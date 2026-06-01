@@ -1,0 +1,5902 @@
+[
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 20.86,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 12.01,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 15.36,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 22.14,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 32.48,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 65.38,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 116.99,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 160.34,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 219.79,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 270.69,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 414.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 648.35,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 1039.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 1555.47,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 2203.47,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 2680.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 3001.49,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 2897.73,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 18.47,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 10.06,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 13.44,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 26.48,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 67.28,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 154.17,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 261.92,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 369.75,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 535.53,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 631.77,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 670.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 676.8,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 760.21,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 833.28,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 985.97,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 1133.88,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 1285.48,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 1352.19,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.12,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.19,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.78,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.38,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.78,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 2.18,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 3.64,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 6.03,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 8.54,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 13.95,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 21.22,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 28.18,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 35.74,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 41.75,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 39.73,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 44.47,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 37.09,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.14,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.28,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.7,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.04,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.83,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 1.99,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 2.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 3.64,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 4.48,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 6.11,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 6.67,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 7.35,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 9.14,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 10.47,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 13.52,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 13.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 15.83,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.07,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 0.5,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 2.15,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 5.62,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 13.61,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 25.29,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 36.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 44.72,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 47.17,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 49.73,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 43.65,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.07,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.08,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 0.52,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 1.27,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 1.6,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 2.29,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 3.17,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 3.03,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 3.33,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 3.81,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 3.95,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 5.4,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.38,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 2.79,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 7.48,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 19.5,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 33.74,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 63.38,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 105.98,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 171.48,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 222.3,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 289.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 322.29,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 331.22,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 314.21,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.05,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.42,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.95,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 4.03,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 9.59,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 21.64,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 25.05,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 34.84,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 44.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 60.99,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 76.93,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 105.77,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 125.95,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 140.39,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 143.86,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.12,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.61,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 2.3,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 8.83,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 20.2,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 31.43,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 42.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 47.53,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 77.25,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 106.74,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 147.9,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 189.67,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 225.45,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 269.02,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 321.65,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 347.04,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.17,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.45,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.74,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 6.04,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 14.41,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 24.45,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 34.18,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 39.02,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 59.6,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 59.75,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 69.66,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 85.65,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 118.13,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 154,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 206.88,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 247.37,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 1.52,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.27,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.2,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.26,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.39,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 1.46,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 5.52,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 11.84,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 23.67,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 43.17,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 66.47,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 89.33,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 113.81,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 145.08,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 168.37,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 200.68,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 206.64,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.67,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.2,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.19,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.07,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.25,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.88,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 2.32,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 3.73,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 4.95,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 8.88,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 14.46,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 19.83,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 31.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 45.48,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 64.01,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 75.49,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 81.27,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.6,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 1.28,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 2.65,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 5.77,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 12.22,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 25.35,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 45.73,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 79.76,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 102.42,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 139.5,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 149.13,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.13,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.47,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 1.07,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 2.43,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 5.08,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 7.73,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 14.17,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 26.28,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 45.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 62.67,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 89.27,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 105.01,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.23,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.18,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.53,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 1.98,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 4.23,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 6.99,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 12.83,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 22.05,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 36.3,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 53.38,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 71.42,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 93.28,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 113.5,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 115.62,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.48,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 1.28,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.26,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.67,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 1.55,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 2.07,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 3.73,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 5.17,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 9.61,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 14.71,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 25,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 36.65,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 54.51,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 75.76,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 90.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 97.85,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.05,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.46,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.62,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 2.08,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 4.23,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 7.42,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 14.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 29.97,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 64.68,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 134.29,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 253.91,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 411.43,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 522.77,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 612.9,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 595.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.38,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.9,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 3.18,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 4.77,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 9.47,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 17.47,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 29.32,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 48.98,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 75.26,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 102.54,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 129.5,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 152.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 161.85,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 168.83,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.06,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 0.22,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 0.41,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 0.61,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 1.04,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 0.92,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 1.36,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 1.91,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 2.78,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 2.21,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 3.19,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.17,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.66,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 11.05,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 34.35,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 84.76,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 177.83,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 253.45,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 219.18,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 186.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 182.88,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 156.14,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 144.35,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 111.96,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 85.23,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 50.83,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.62,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 3.85,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 12.57,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 16.74,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 20.05,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 18.36,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 17.74,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 16.71,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 16.19,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 14.9,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 14.36,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 15.37,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 17.79,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 18.21,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.24,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.76,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 4.24,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 8.31,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 11.78,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 14.92,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 22.53,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 31.68,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 32.01,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 27.45,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 23.69,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 19.03,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 15.29,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 9.93,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 5.65,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.12,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.41,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 1.69,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 2.61,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 3.82,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 4.22,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 5.83,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 7.6,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 11.49,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 18.21,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 22.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 21.86,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 19.01,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 17.87,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 19.4,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 20.11,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 19.05,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 16.57,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.03,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.07,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.1,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.25,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 1.23,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 4.04,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 15.28,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 51.36,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 136.19,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 276.15,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 461.28,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 573.48,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 553.55,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 414.97,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 1.16,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.29,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.18,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.83,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 2.52,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 5.96,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 11.01,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 16.32,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 19.25,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 24.57,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 30.25,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 37.21,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 47.1,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 51.7,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 50.8,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 42.14,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 36.09,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.35,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.19,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.68,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.57,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 2.02,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 4.06,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 6.51,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 7.39,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 9.84,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 11.97,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 16.81,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 18.93,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 20.94,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 21.58,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 19.34,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 13.53,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 0.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.06,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 0.13,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 0.26,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.47,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.9,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 1.63,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 4.48,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 7.68,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 14.42,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 26.19,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 45.32,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 71.78,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 98.41,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 132.64,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 153.94,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 0.09,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 0.38,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 0.6,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 1.13,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 1.82,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 2.98,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 5.11,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 7.69,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 11.55,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 18.89,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 25.08,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 26.97,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 2.48,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 1.92,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 2.49,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 1.65,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.71,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.86,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 2.06,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 2.99,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 3.44,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 3.21,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 3.98,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 5.06,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 6.45,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 8.19,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 10.48,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 14.38,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 15.5,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 16.93,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 2.29,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 2.18,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 1.67,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 1.16,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.07,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.55,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 1.72,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 2.15,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 2,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 2.84,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 3.05,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 3.76,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 5.13,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 6.03,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 8.31,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 9.28,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 12.22,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 10.44,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.74,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 3.54,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 9.81,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 29.81,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 55.33,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 62.73,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 65.58,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 53.08,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 47.39,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 43.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 40.49,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 34.1,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 26.02,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 19.75,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 13.47,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 8.46,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.27,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 2.13,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 10.62,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 40.97,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 100.35,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 151.43,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 170.63,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 190.93,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 166.04,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 155.27,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 133.47,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 117.73,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 90.3,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 67.03,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 42.73,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 25.97,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 12.69,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 1.04,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 1.58,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 2.51,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 2.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 2.43,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 2.93,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 3.98,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 5.23,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 7.98,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 8.58,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 12.49,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 16.32,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 22.74,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 30.6,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 40.34,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 52.74,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 60.97,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 59.86,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 1.22,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 0.75,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 0.74,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 0.92,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 1.93,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 1.89,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 3.51,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 4.83,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 6.38,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 7.31,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 8.81,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 11.95,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 14.58,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 18.69,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 25.46,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 29.97,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 35.68,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 30.03,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 7.03,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 5.2,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 4.02,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 4.85,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 3.46,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 3.77,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 4.08,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 5.01,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 5.97,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 6.67,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 7.36,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 8.87,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 12.47,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 17.32,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 24.9,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 30.37,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 35.37,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 36.96,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "0-4",
+    "ageGroupStart": 0,
+    "ageGroupEnd": 4,
+    "rate": 7.03,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "5-9",
+    "ageGroupStart": 5,
+    "ageGroupEnd": 9,
+    "rate": 3.38,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "10-14",
+    "ageGroupStart": 10,
+    "ageGroupEnd": 14,
+    "rate": 2.81,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "15-19",
+    "ageGroupStart": 15,
+    "ageGroupEnd": 19,
+    "rate": 2.38,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "20-24",
+    "ageGroupStart": 20,
+    "ageGroupEnd": 24,
+    "rate": 3.19,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "25-29",
+    "ageGroupStart": 25,
+    "ageGroupEnd": 29,
+    "rate": 2.82,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "30-34",
+    "ageGroupStart": 30,
+    "ageGroupEnd": 34,
+    "rate": 3.34,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "35-39",
+    "ageGroupStart": 35,
+    "ageGroupEnd": 39,
+    "rate": 3.37,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "40-44",
+    "ageGroupStart": 40,
+    "ageGroupEnd": 44,
+    "rate": 4.36,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "45-49",
+    "ageGroupStart": 45,
+    "ageGroupEnd": 49,
+    "rate": 4.57,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "50-54",
+    "ageGroupStart": 50,
+    "ageGroupEnd": 54,
+    "rate": 4.88,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "55-59",
+    "ageGroupStart": 55,
+    "ageGroupEnd": 59,
+    "rate": 6.77,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "60-64",
+    "ageGroupStart": 60,
+    "ageGroupEnd": 64,
+    "rate": 8.99,
+    "trend": "flat"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "65-69",
+    "ageGroupStart": 65,
+    "ageGroupEnd": 69,
+    "rate": 11.21,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "70-74",
+    "ageGroupStart": 70,
+    "ageGroupEnd": 74,
+    "rate": 14.13,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "75-79",
+    "ageGroupStart": 75,
+    "ageGroupEnd": 79,
+    "rate": 17.27,
+    "trend": "down"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "80-84",
+    "ageGroupStart": 80,
+    "ageGroupEnd": 84,
+    "rate": 19.3,
+    "trend": "up"
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "ageGroup": "85+",
+    "ageGroupStart": 85,
+    "ageGroupEnd": null,
+    "rate": 16.01,
+    "trend": "down"
+  }
+]

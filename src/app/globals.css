@@ -2,26 +2,76 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* === 디자인 시스템 토큰 === */
+    --teal: #0f6e56;
+    --teal-lt: #e1f5ee;
+    --coral: #d85a30;
+    --coral-lt: #faece7;
+    --blue: #378add;
+    --blue-lt: #e6f1fb;
+    --amber: #ef9f27;
+    --amber-lt: #faeeda;
+    --surface: #ffffff;
+    --bg: #f4f3ef;
+    --border: rgba(0, 0, 0, 0.08);
+    --text: #1a1a18;
+    --muted: #6b6b67;
+    --hint: #a0a09a;
+
+    /* === shadcn/ui 시맨틱 토큰 (위 디자인 토큰에 매핑) === */
+    --background: var(--bg);
+    --foreground: var(--text);
+    --card: var(--surface);
+    --card-foreground: var(--text);
+    --popover: var(--surface);
+    --popover-foreground: var(--text);
+    --primary: var(--teal);
+    --primary-foreground: #ffffff;
+    --secondary: var(--teal-lt);
+    --secondary-foreground: var(--teal);
+    --muted-bg: #ecebe6;
+    --accent: var(--blue-lt);
+    --accent-foreground: var(--blue);
+    --destructive: var(--coral);
+    --destructive-foreground: #ffffff;
+    --input: rgba(0, 0, 0, 0.12);
+    --ring: var(--teal);
+    --radius: 0.75rem;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+  .print-color-exact {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+  html,
+  body {
+    background: #fff;
+  }
+  .print-color-exact {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

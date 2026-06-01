@@ -1,0 +1,58 @@
+[
+  {
+    "cancerCode": "stomach",
+    "target": "all",
+    "startAge": 40,
+    "intervalYears": 2,
+    "method": "위내시경 검사",
+    "note": "만 40세 이상 2년마다. 국가암검진 대상 항목입니다."
+  },
+  {
+    "cancerCode": "colon",
+    "target": "all",
+    "startAge": 45,
+    "intervalYears": 1,
+    "method": "분변잠혈검사(이상 시 대장내시경)",
+    "note": "만 45세 이상 매년 분변잠혈검사를 권장합니다."
+  },
+  {
+    "cancerCode": "liver",
+    "target": "all",
+    "startAge": 40,
+    "intervalYears": 0.5,
+    "method": "간 초음파 + 혈청 AFP 검사",
+    "note": "B·C형 간염 보유자 등 고위험군은 만 40세부터 6개월마다."
+  },
+  {
+    "cancerCode": "lung",
+    "target": "all",
+    "startAge": 54,
+    "intervalYears": 1,
+    "method": "저선량 흉부 CT",
+    "note": "30갑년 이상 흡연 고위험군(만 54~74세)에 대해 매년 권장."
+  },
+  {
+    "cancerCode": "breast",
+    "target": "F",
+    "startAge": 40,
+    "intervalYears": 2,
+    "method": "유방촬영술(맘모그래피)",
+    "note": "만 40세 이상 여성 2년마다. 국가암검진 대상 항목입니다."
+  },
+  {
+    "cancerCode": "cervix",
+    "target": "F",
+    "startAge": 20,
+    "intervalYears": 2,
+    "method": "자궁경부세포검사",
+    "note": "만 20세 이상 여성 2년마다. 국가암검진 대상 항목입니다."
+  },
+  {
+    "cancerCode": "prostate",
+    "target": "M",
+    "startAge": 50,
+    "intervalYears": 1,
+    "method": "혈청 PSA 검사",
+    "note": "만 50세 이상(가족력 있으면 45세) 남성은 의료진과 상담 후 결정."
+  }
+]

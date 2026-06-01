@@ -1,0 +1,254 @@
+[
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "M",
+    "survivalRate5yr": 68.2,
+    "patientCount": 614074
+  },
+  {
+    "cancerCode": "ALL",
+    "cancerName": "모든 암",
+    "sex": "F",
+    "survivalRate5yr": 79.4,
+    "patientCount": 579872
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "M",
+    "survivalRate5yr": 67.6,
+    "patientCount": 12922
+  },
+  {
+    "cancerCode": "oral",
+    "cancerName": "입술, 구강 및 인두",
+    "sex": "F",
+    "survivalRate5yr": 77.3,
+    "patientCount": 5153
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "M",
+    "survivalRate5yr": 42.9,
+    "patientCount": 10556
+  },
+  {
+    "cancerCode": "esophagus",
+    "cancerName": "식도",
+    "sex": "F",
+    "survivalRate5yr": 48.8,
+    "patientCount": 1366
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "M",
+    "survivalRate5yr": 79.3,
+    "patientCount": 86633
+  },
+  {
+    "cancerCode": "stomach",
+    "cancerName": "위",
+    "sex": "F",
+    "survivalRate5yr": 77.3,
+    "patientCount": 43122
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "M",
+    "survivalRate5yr": 76.7,
+    "patientCount": 82699
+  },
+  {
+    "cancerCode": "colon",
+    "cancerName": "대장",
+    "sex": "F",
+    "survivalRate5yr": 73.9,
+    "patientCount": 57424
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "M",
+    "survivalRate5yr": 41.2,
+    "patientCount": 48322
+  },
+  {
+    "cancerCode": "liver",
+    "cancerName": "간",
+    "sex": "F",
+    "survivalRate5yr": 38.2,
+    "patientCount": 16745
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "M",
+    "survivalRate5yr": 30.1,
+    "patientCount": 16914
+  },
+  {
+    "cancerCode": "bile_duct",
+    "cancerName": "담낭 및 기타 담도",
+    "sex": "F",
+    "survivalRate5yr": 27.7,
+    "patientCount": 15029
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "M",
+    "survivalRate5yr": 16.1,
+    "patientCount": 18972
+  },
+  {
+    "cancerCode": "pancreas",
+    "cancerName": "췌장",
+    "sex": "F",
+    "survivalRate5yr": 18,
+    "patientCount": 18453
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "M",
+    "survivalRate5yr": 35.4,
+    "patientCount": 84537
+  },
+  {
+    "cancerCode": "lung",
+    "cancerName": "폐",
+    "sex": "F",
+    "survivalRate5yr": 56.7,
+    "patientCount": 41541
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "M",
+    "survivalRate5yr": 88.2,
+    "patientCount": 561
+  },
+  {
+    "cancerCode": "breast",
+    "cancerName": "유방",
+    "sex": "F",
+    "survivalRate5yr": 94.8,
+    "patientCount": 128871
+  },
+  {
+    "cancerCode": "cervix",
+    "cancerName": "자궁경부",
+    "sex": "F",
+    "survivalRate5yr": 79,
+    "patientCount": 14689
+  },
+  {
+    "cancerCode": "uterus",
+    "cancerName": "자궁체부",
+    "sex": "F",
+    "survivalRate5yr": 89.1,
+    "patientCount": 16109
+  },
+  {
+    "cancerCode": "ovary",
+    "cancerName": "난소",
+    "sex": "F",
+    "survivalRate5yr": 66.8,
+    "patientCount": 13528
+  },
+  {
+    "cancerCode": "prostate",
+    "cancerName": "전립선",
+    "sex": "M",
+    "survivalRate5yr": 96.9,
+    "patientCount": 83839
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "M",
+    "survivalRate5yr": 87.9,
+    "patientCount": 20117
+  },
+  {
+    "cancerCode": "kidney",
+    "cancerName": "신장",
+    "sex": "F",
+    "survivalRate5yr": 87.9,
+    "patientCount": 8710
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "M",
+    "survivalRate5yr": 80,
+    "patientCount": 17382
+  },
+  {
+    "cancerCode": "bladder",
+    "cancerName": "방광",
+    "sex": "F",
+    "survivalRate5yr": 70.9,
+    "patientCount": 4148
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "M",
+    "survivalRate5yr": 37.6,
+    "patientCount": 4959
+  },
+  {
+    "cancerCode": "brain",
+    "cancerName": "뇌 및 중추신경계",
+    "sex": "F",
+    "survivalRate5yr": 40.9,
+    "patientCount": 4183
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "M",
+    "survivalRate5yr": 100,
+    "patientCount": 39795
+  },
+  {
+    "cancerCode": "thyroid",
+    "cancerName": "갑상선",
+    "sex": "F",
+    "survivalRate5yr": 100,
+    "patientCount": 117980
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "M",
+    "survivalRate5yr": 66.3,
+    "patientCount": 14558
+  },
+  {
+    "cancerCode": "lymphoma",
+    "cancerName": "비호지킨 림프종",
+    "sex": "F",
+    "survivalRate5yr": 65.6,
+    "patientCount": 10884
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "M",
+    "survivalRate5yr": 56,
+    "patientCount": 9905
+  },
+  {
+    "cancerCode": "leukemia",
+    "cancerName": "백혈병",
+    "sex": "F",
+    "survivalRate5yr": 55.2,
+    "patientCount": 7165
+  }
+]

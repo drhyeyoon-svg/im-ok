@@ -1,0 +1,22 @@
+[
+  { "code": "ALL", "name": "모든 암", "color": "teal", "organ": "전체", "description": "C00-C96 전체 암을 합산한 통계입니다." },
+  { "code": "stomach", "name": "위암", "color": "teal", "organ": "위", "description": "한국에서 발생률이 높지만 조기검진으로 사망률이 크게 감소했습니다." },
+  { "code": "colon", "name": "대장암", "color": "blue", "organ": "대장·직장", "description": "식습관 서구화와 함께 발생률이 꾸준히 증가하고 있습니다." },
+  { "code": "lung", "name": "폐암", "color": "coral", "organ": "폐", "description": "흡연이 가장 큰 위험요인이며 사망률이 높아 고위험군 조기검진이 중요합니다." },
+  { "code": "liver", "name": "간암", "color": "amber", "organ": "간", "description": "만성 B·C형 간염, 간경변이 주요 위험요인입니다." },
+  { "code": "pancreas", "name": "췌장암", "color": "amber", "organ": "췌장", "description": "조기 발견이 어려워 예후가 좋지 않은 암입니다." },
+  { "code": "thyroid", "name": "갑상선암", "color": "teal", "organ": "갑상선", "description": "비교적 예후가 좋으며 여성에서 발생률이 높습니다." },
+  { "code": "breast", "name": "유방암", "color": "coral", "organ": "유방", "sexSpecific": "F", "description": "여성에서 가장 흔한 암 중 하나로 정기 유방촬영이 권장됩니다." },
+  { "code": "cervix", "name": "자궁경부암", "color": "blue", "organ": "자궁경부", "sexSpecific": "F", "description": "HPV 감염이 주요 원인으로 백신·정기검사로 예방 가능합니다." },
+  { "code": "uterus", "name": "자궁체부암", "color": "coral", "organ": "자궁체부", "sexSpecific": "F", "description": "자궁내막에서 발생하며 비만·호르몬과 관련이 있습니다." },
+  { "code": "ovary", "name": "난소암", "color": "blue", "organ": "난소", "sexSpecific": "F", "description": "조기 증상이 적어 발견이 늦는 경우가 많습니다." },
+  { "code": "prostate", "name": "전립선암", "color": "blue", "organ": "전립선", "sexSpecific": "M", "description": "고령 남성에서 급증하며 PSA 검사로 조기발견이 가능합니다." },
+  { "code": "bile_duct", "name": "담낭·담도암", "color": "amber", "organ": "담낭·담도", "description": "예후가 좋지 않으며 담석·만성 염증과 관련됩니다." },
+  { "code": "esophagus", "name": "식도암", "color": "coral", "organ": "식도", "description": "흡연·음주가 주요 위험요인입니다." },
+  { "code": "kidney", "name": "신장암", "color": "blue", "organ": "신장", "description": "건강검진 영상검사로 우연히 발견되는 경우가 많습니다." },
+  { "code": "bladder", "name": "방광암", "color": "amber", "organ": "방광", "description": "흡연이 주요 위험요인이며 혈뇨가 흔한 증상입니다." },
+  { "code": "brain", "name": "뇌·중추신경계암", "color": "teal", "organ": "뇌·중추신경계", "description": "발생률은 낮지만 위치에 따라 다양한 증상을 보입니다." },
+  { "code": "lymphoma", "name": "비호지킨 림프종", "color": "teal", "organ": "림프계", "description": "림프조직에서 발생하며 종류가 매우 다양합니다." },
+  { "code": "leukemia", "name": "백혈병", "color": "coral", "organ": "혈액", "description": "혈액·골수의 암으로 소아부터 고령까지 발생합니다." },
+  { "code": "oral", "name": "구강·인두암", "color": "amber", "organ": "입술·구강·인두", "description": "흡연·음주·HPV가 위험요인입니다." }
+]
