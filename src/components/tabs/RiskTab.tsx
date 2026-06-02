@@ -27,6 +27,7 @@ const BAR_TEAL_LT = "#9FE1CB";
 interface RiskTabProps {
   age: number;
   sex: Sex;
+  exportMode?: boolean;
 }
 
 const cardStyle: React.CSSProperties = {
@@ -148,7 +149,7 @@ function CustomTooltip({
   );
 }
 
-export function RiskTab({ age, sex }: RiskTabProps) {
+export function RiskTab({ age, sex, exportMode = false }: RiskTabProps) {
   const currentGroup = getAgeGroupFromAge(age);
 
   // ── 파트 A: 사망위험 순위 ──
@@ -587,6 +588,7 @@ export function RiskTab({ age, sex }: RiskTabProps) {
 
               {/* 연령대별 세로 막대그래프 */}
               <div style={{ minHeight: 220 }}>
+                {!exportMode && (
                 <div className="print:hidden">
                   <ResponsiveContainer width="100%" height={200}>
                     <BarChart
@@ -643,8 +645,18 @@ export function RiskTab({ age, sex }: RiskTabProps) {
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
+                )}
 
-                <div className="hidden print:block">
+                {exportMode && (
+                  <div>
+                    <PrintBarChart
+                      data={printChartData}
+                      currentAgeGroup={currentAgeGroup}
+                    />
+                  </div>
+                )}
+
+                <div className={exportMode ? "hidden" : "hidden print:block"}>
                   <PrintBarChart
                     data={printChartData}
                     currentAgeGroup={currentAgeGroup}

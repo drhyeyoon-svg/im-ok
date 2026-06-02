@@ -60,6 +60,21 @@
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
+
+  /* html2canvas 캡처용 — oklch/CSS 변수 대신 hex 고정 */
+  .pdf-export-root {
+    --background: #f4f3ef;
+    --foreground: #1a1a18;
+    --text: #1a1a18;
+    --muted: #6b6b67;
+    --hint: #a0a09a;
+    --teal: #0f6e56;
+    --teal-lt: #e1f5ee;
+    --surface: #ffffff;
+    --border: rgba(0, 0, 0, 0.08);
+    background: #f4f3ef;
+    color: #171717;
+  }
 }
 
 @media print {
