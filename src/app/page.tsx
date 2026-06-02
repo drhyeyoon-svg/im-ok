@@ -1,4 +1,5 @@
 import { InputForm } from "@/components/InputForm";
+import { AppInfoButton } from "@/components/AppInfoModal";
 
 const FEATURES = [
   {
@@ -43,12 +44,18 @@ export default function Home() {
             암·OK
           </span>
         </div>
-        <span
-          className="rounded-full px-2.5 py-1 text-[10px] font-medium"
-          style={{ backgroundColor: "#E1F5EE", color: "#0F6E56" }}
-        >
-          공익 · 무료
-        </span>
+        <div className="flex items-center gap-2">
+          <AppInfoButton
+            showCreatorInModal
+            className="inline-flex items-center gap-1 text-[12px] text-hint transition-colors hover:text-foreground"
+          />
+          <span
+            className="rounded-full px-2.5 py-1 text-[10px] font-medium"
+            style={{ backgroundColor: "#E1F5EE", color: "#0F6E56" }}
+          >
+            공익 · 무료
+          </span>
+        </div>
       </div>
 
       {/* 2. 히어로 */}
@@ -110,7 +117,7 @@ export default function Home() {
       </div>
 
       {/* 6. 데이터 출처 */}
-      <div className="mt-6 flex flex-wrap justify-center gap-2">
+      <div className="mt-6 flex flex-wrap justify-center gap-2 pb-10">
         {DATA_SOURCES.map((label) => (
           <span
             key={label}
@@ -122,10 +129,6 @@ export default function Home() {
           </span>
         ))}
       </div>
-
-      <p className="mt-4 pb-10 text-center text-[11px] text-hint">
-        만든이 · 바른장내과의원 장혜윤
-      </p>
     </main>
   );
 }
