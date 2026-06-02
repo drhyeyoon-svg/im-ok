@@ -126,37 +126,37 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
     <div className="space-y-6">
       {/* ── 섹션 A: 한눈에 보기 ── */}
       <section>
-        <h3 className="mb-3 text-sm font-semibold text-foreground">
+        <h3 className="mb-3 break-keep text-sm font-semibold text-foreground">
           한눈에 보기
         </h3>
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {/* 타일1: 전체 암 조발생률 */}
-          <div style={cardStyle} className="flex flex-col items-center">
-            <p className="mb-2 text-center text-xs leading-tight text-muted-foreground">
+          <div style={cardStyle} className="flex min-w-0 flex-col items-center">
+            <p className="mb-2 break-keep text-center text-xs leading-tight text-muted-foreground">
               전체 암 조발생률
             </p>
             <DonutRing value={tile1Fill} color={TEAL} size={72}>
-              <span className="text-base font-bold text-foreground">
+              <span className="whitespace-nowrap text-base font-bold text-foreground">
                 {ratePct(overview.allRate)}
               </span>
             </DonutRing>
-            <p className="mt-2 text-center text-[11px] text-muted-foreground">
-              10만 명 중 <b className="text-foreground">{allRate}</b>명
+            <p className="mt-2 break-keep text-center text-xs leading-relaxed text-muted-foreground sm:text-[11px]">
+              10만 명 중{" "}
+              <b className="whitespace-nowrap text-foreground">{allRate}</b>명
             </p>
           </div>
 
           {/* 타일2: 누적 발생 확률 (위: 현재까지 / 아래: 잔여) */}
           <div
             style={cardStyle}
-            className="flex flex-col items-center justify-center text-center"
+            className="flex min-w-0 flex-col items-center justify-center text-center"
           >
-            {/* 위쪽: 현재까지 누적 (0세~현재) */}
-            <p className="mb-2 text-xs leading-tight text-muted-foreground">
+            <p className="mb-2 break-keep text-xs leading-tight text-muted-foreground">
               현재 연령대까지 누적 발생 확률
             </p>
             {cumulativeAll != null ? (
               <DonutRing value={cumulativeAll} color={TEAL} size={72}>
-                <span className="text-lg font-bold text-foreground">
+                <span className="whitespace-nowrap text-lg font-bold text-foreground">
                   {fmtPct(cumulativeAll)}
                   <span className="text-xs">%</span>
                 </span>
@@ -164,7 +164,7 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
             ) : (
               <p className="py-2 text-[12px] text-hint">자료없음</p>
             )}
-            <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground">
+            <p className="mt-2 break-keep text-xs leading-relaxed text-muted-foreground">
               5세 단위 통계자료 특성상 현재 나이가 속한 연령군의 끝까지
               포함한 값입니다.
             </p>
@@ -173,23 +173,23 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
             <div className="my-3 h-px w-full bg-border" />
 
             {/* 아래쪽: 잔여 누적 (링 없이 숫자+텍스트) */}
-            <p className="text-xs leading-tight text-muted-foreground">
+            <p className="break-keep text-xs leading-tight text-muted-foreground">
               잔여 누적 발생 확률
             </p>
             {over85 ? (
-              <p className="px-1 pt-1 text-[12px] leading-relaxed text-muted-foreground">
+              <p className="break-keep px-1 pt-1 text-xs leading-relaxed text-muted-foreground">
                 해당 연령대는 누적 확률 산출 기준을 초과합니다
               </p>
             ) : (
               <>
                 <p
-                  className="mt-0.5 text-lg font-bold"
+                  className="mt-0.5 whitespace-nowrap text-lg font-bold"
                   style={{ color: "#5DCAA5" }}
                 >
                   {fmtPct(overview.residualRiskTo84)}
                   <span className="text-xs">%</span>
                 </p>
-                <p className="text-[11px] text-muted-foreground">
+                <p className="break-keep text-xs leading-relaxed text-muted-foreground sm:text-[11px]">
                   현재 연령대부터 84세까지
                 </p>
               </>
@@ -199,9 +199,9 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
           {/* 타일3: 발생 1위 암종 */}
           <div
             style={cardStyle}
-            className="flex flex-col items-center justify-center"
+            className="flex min-w-0 flex-col items-center justify-center"
           >
-            <p className="mb-2 text-center text-xs leading-tight text-muted-foreground">
+            <p className="mb-2 break-keep text-center text-xs leading-tight text-muted-foreground">
               발생 1위 암종
             </p>
             {leader && (
@@ -212,13 +212,13 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
                 >
                   TOP 1
                 </span>
-                <span className="text-center text-[15px] font-bold leading-tight text-foreground">
+                <span className="min-w-0 break-keep text-center text-[15px] font-bold leading-tight text-foreground">
                   {leader.cancerName}
                 </span>
-                <span className="mt-1 text-lg font-bold text-teal">
+                <span className="mt-1 whitespace-nowrap text-lg font-bold text-teal">
                   {ratePct(leader.rate)}
                 </span>
-                <span className="text-[11px] text-muted-foreground">
+                <span className="whitespace-nowrap text-xs leading-relaxed text-muted-foreground sm:text-[11px]">
                   {leader.rate.toLocaleString()}명/10만명
                 </span>
               </>
@@ -229,7 +229,7 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
 
       {/* ── 섹션 B: 이 나이 호발암 TOP 5 ── */}
       <section>
-        <h3 className="mb-3 text-sm font-semibold text-foreground">
+        <h3 className="mb-3 break-keep text-sm font-semibold text-foreground">
           이 나이 호발암 TOP 5
         </h3>
         <div style={cardStyle} className="space-y-3.5">
@@ -237,13 +237,13 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
             const pct = (risk.rate / topRate) * 100;
             const color = TREND_COLOR[risk.trend];
             return (
-              <div key={risk.cancerCode} className="space-y-1.5">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-muted text-[11px] font-semibold text-muted-foreground">
+              <div key={risk.cancerCode} className="min-w-0 space-y-1.5">
+                <div className="flex min-w-0 items-center justify-between gap-2">
+                  <div className="flex min-w-0 items-center gap-2">
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-muted text-[11px] font-semibold text-muted-foreground">
                       {i + 1}
                     </span>
-                    <span className="text-sm font-medium text-foreground">
+                    <span className="min-w-0 break-keep text-sm font-medium leading-tight text-foreground">
                       {risk.cancerName}
                     </span>
                     <span
@@ -253,7 +253,7 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
                       {TREND_ARROW[risk.trend]} {TREND_LABEL[risk.trend]}
                     </span>
                   </div>
-                  <span className="flex items-baseline gap-1">
+                  <span className="flex shrink-0 items-baseline gap-1 whitespace-nowrap">
                     <span className="text-[15px] font-medium text-foreground">
                       {ratePct(risk.rate)}
                     </span>
@@ -279,10 +279,10 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
 
       {/* ── 섹션 C: 암종별 누적 발생률 미니 링 ── */}
       <section>
-        <h3 className="mb-1 text-sm font-semibold text-foreground">
+        <h3 className="mb-1 break-keep text-sm font-semibold text-foreground">
           암종별 누적 발생률
         </h3>
-        <p className="mb-3 text-xs text-muted-foreground">
+        <p className="mb-3 break-keep text-xs leading-relaxed text-muted-foreground">
           0세부터 현재까지 기준 누적 발생 확률
         </p>
         <div style={cardStyle}>
@@ -309,10 +309,10 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
                       {fmtPct(cum)}%
                     </span>
                   </DonutRing>
-                  <span className="text-center text-[11px] font-medium leading-tight text-foreground">
+                  <span className="min-w-0 break-keep text-center text-[11px] font-medium leading-tight text-foreground">
                     {risk.cancerName}
                   </span>
-                  <span className="text-center text-[10px] leading-tight text-hint">
+                  <span className="break-keep text-center text-[10px] leading-tight text-hint">
                     0세~현재
                   </span>
                 </div>

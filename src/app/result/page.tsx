@@ -125,14 +125,20 @@ function ResultBody() {
         <div className="mt-5 print:hidden">
           <Tabs defaultValue="overview" className="w-full">
             <TabsList className="grid h-11 w-full grid-cols-3 rounded-full bg-[var(--bg)] p-1">
-              <TabsTrigger value="overview" className="rounded-full">
-                전체 개요
+              <TabsTrigger
+                value="overview"
+                className="rounded-full px-2 text-sm"
+              >
+                <span className="sm:hidden">전체</span>
+                <span className="hidden sm:inline">전체 개요</span>
               </TabsTrigger>
-              <TabsTrigger value="risk" className="rounded-full">
-                암종별 위험도
+              <TabsTrigger value="risk" className="rounded-full px-2 text-sm">
+                <span className="sm:hidden">암위험</span>
+                <span className="hidden sm:inline">암종별 위험도</span>
               </TabsTrigger>
-              <TabsTrigger value="guide" className="rounded-full">
-                검진 가이드
+              <TabsTrigger value="guide" className="rounded-full px-2 text-sm">
+                <span className="sm:hidden">검진</span>
+                <span className="hidden sm:inline">검진 가이드</span>
               </TabsTrigger>
             </TabsList>
 

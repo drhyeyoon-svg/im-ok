@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import { ChevronUp, ChevronDown } from "lucide-react";
 import {
   BarChart,
   Bar,
@@ -97,9 +96,15 @@ function classifyBadge(
 ): { label: string; color: "blue" | "teal" | "amber" | "coral" } {
   if (survival >= 90) return { label: "생존율 매우 높음", color: "blue" };
   if (survival >= 65) return { label: "생존율↑ 빈도↑", color: "teal" };
-  if (rate >= 12) return { label: "사망률↑ 중간빈도", color: "amber" };
-  return { label: "사망률↑ 빈도↓", color: "coral" };
+  if (rate >= 12) return { label: "치명도↑ 중간빈도", color: "amber" };
+  return { label: "치명도↑ 빈도↓", color: "coral" };
 }
+
+const SORT_OPTIONS: { key: SortKey; label: string }[] = [
+  { key: "deathRate", label: "치명도" },
+  { key: "incidence", label: "빈도" },
+  { key: "burden", label: "암부담" },
+];
 
 const TREND_ARROW: Record<Trend, string> = { up: "↑", down: "↓", flat: "→" };
 const TREND_COLOR: Record<Trend, string> = {
@@ -155,9 +160,8 @@ export function RiskTab({ age, sex }: RiskTabProps) {
       ),
     [age, sex]
   );
-  const maxRate = Math.max(...filteredRows.map((r) => r.rate), 1);
 
-  // 전체/TOP10 토글 + 정렬 상태 (기본: 사망률 높은 순)
+  // 전체/TOP10 토글 + 정렬 상태 (기본: 치명도 높은 순)
   const [showAll, setShowAll] = React.useState(false);
   const [sortKey, setSortKey] = React.useState<SortKey>("deathRate");
   const [sortDir, setSortDir] = React.useState<SortDir>("asc");
@@ -187,12 +191,6 @@ export function RiskTab({ age, sex }: RiskTabProps) {
   }, [filteredRows, sortKey, sortDir]);
 
   const displayedRows = showAll ? sortedRows : sortedRows.slice(0, 10);
-
-  // 암 부담 = 발생률 × 치명률. 정규화 기준은 sortedRows 전체.
-  const maxBurden = Math.max(
-    ...sortedRows.map((r) => r.rate * (1 - (r.survivalRate5yr ?? 100) / 100)),
-    1
-  );
 
   // 현재 연령대 조발생률 기준 상위 5개
   const topByRate = React.useMemo(
@@ -292,183 +290,155 @@ export function RiskTab({ age, sex }: RiskTabProps) {
 
   return (
     <div className="space-y-6">
-      {/* ── 파트 A: 사망위험 순위 (2열) ── */}
+      {/* ── 파트 A: 암부담 참고 순위 (2열) ── */}
       <section>
-        <div className="mb-3 flex items-center justify-between gap-3">
-          <div>
-            <h3 className="text-sm font-semibold text-foreground">
-              사망위험 순위
-            </h3>
-            <p className="text-xs text-muted-foreground">
-              사망률 높은 순서 · 현재 나이({age}세) 기준
-            </p>
+        <div className="mb-3 space-y-3">
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div className="min-w-0">
+              <h3 className="break-keep text-sm font-semibold text-foreground">
+                암부담 참고 순위
+              </h3>
+              <p className="break-keep text-xs text-muted-foreground">
+                5년 생존율 기준 치명도 높은 순서 · 현재 나이({age}세) 기준
+              </p>
+            </div>
+            <div className="flex shrink-0 overflow-hidden rounded-full border border-teal">
+              <button
+                type="button"
+                onClick={() => setShowAll(false)}
+                className={`px-3 py-1 text-[12px] font-medium transition-colors ${
+                  !showAll ? "bg-teal text-white" : "bg-transparent text-teal"
+                }`}
+              >
+                TOP 10
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowAll(true)}
+                className={`px-3 py-1 text-[12px] font-medium transition-colors ${
+                  showAll ? "bg-teal text-white" : "bg-transparent text-teal"
+                }`}
+              >
+                전체 보기
+              </button>
+            </div>
           </div>
-          <div className="flex shrink-0 overflow-hidden rounded-full border border-teal">
-            <button
-              type="button"
-              onClick={() => setShowAll(false)}
-              className={`px-3 py-1 text-[12px] font-medium transition-colors ${
-                !showAll ? "bg-teal text-white" : "bg-transparent text-teal"
-              }`}
-            >
-              TOP 10
-            </button>
-            <button
-              type="button"
-              onClick={() => setShowAll(true)}
-              className={`px-3 py-1 text-[12px] font-medium transition-colors ${
-                showAll ? "bg-teal text-white" : "bg-transparent text-teal"
-              }`}
-            >
-              전체 보기
-            </button>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="shrink-0 text-[11px] font-medium text-muted-foreground">
+              정렬
+            </span>
+            {SORT_OPTIONS.map((opt) => {
+              const active = sortKey === opt.key;
+              return (
+                <button
+                  key={opt.key}
+                  type="button"
+                  onClick={() => handleSort(opt.key)}
+                  className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-[12px] font-medium transition-colors ${
+                    active
+                      ? "bg-teal text-white"
+                      : "border border-border bg-white text-foreground hover:bg-muted"
+                  }`}
+                >
+                  {opt.label}
+                  {active && (
+                    <span className="text-[11px]">
+                      {sortDir === "asc" ? "↓" : "↑"}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+            <span className="text-[11px] text-hint">
+              {sortDir === "asc" ? "높은순" : "낮은순"}
+            </span>
           </div>
         </div>
 
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-5">
-          {/* 왼쪽 60%: 순위 테이블 */}
           <div className="lg:col-span-3">
-            <div style={cardStyle} className="overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
-                <colgroup>
-                  <col style={{ width: "28px" }} />
-                  <col />
-                  <col style={{ width: "68px" }} />
-                  <col style={{ width: "120px" }} />
-                  <col style={{ width: "90px" }} />
-                </colgroup>
-                <thead>
-                  <tr className="border-b border-border text-[11px] font-medium text-muted-foreground">
-                    <th className="py-2 pr-2 font-medium text-center">순위</th>
-                    <th className="py-2 pr-3 font-medium text-center">암종</th>
-                    <th className="py-2 pr-2 font-medium text-center">
-                      <button
-                        type="button"
-                        onClick={() => handleSort("deathRate")}
-                        className="inline-flex cursor-pointer items-center gap-1 transition-colors hover:text-foreground"
-                      >
-                        사망률
-                        <SortIcon
-                          active={sortKey === "deathRate"}
-                          dir={sortDir}
-                        />
-                      </button>
-                    </th>
-                    <th className="py-2 pr-2 font-medium text-center">
-                      <button
-                        type="button"
-                        onClick={() => handleSort("incidence")}
-                        className="inline-flex cursor-pointer items-center gap-1 transition-colors hover:text-foreground"
-                      >
-                        빈도
-                        <SortIcon
-                          active={sortKey === "incidence"}
-                          dir={sortDir}
-                        />
-                      </button>
-                    </th>
-                    <th
-                      className="py-2 font-medium text-center"
-                      title="발생률 × 치명률 기반 질병 부담 추정치. 공식 DALY 아님."
-                    >
-                      <button
-                        type="button"
-                        onClick={() => handleSort("burden")}
-                        className="inline-flex cursor-pointer items-center gap-1 transition-colors hover:text-foreground"
-                      >
-                        암부담
-                        <SortIcon active={sortKey === "burden"} dir={sortDir} />
-                      </button>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {displayedRows.map((r, i) => {
-                    const survival = r.survivalRate5yr ?? 0;
-                    const deathRate = 100 - survival;
-                    const barPct = (r.rate / maxRate) * 100;
-                    const badge = classifyBadge(survival, r.rate);
-                    const burden =
-                      r.rate * (1 - (r.survivalRate5yr ?? 100) / 100);
-                    const burdenColor =
-                      burden >= 5
-                        ? "#D85A30"
-                        : burden >= 1
-                          ? "#EF9F27"
-                          : "#0F6E56";
-                    return (
-                      <tr
-                        key={r.cancerCode}
-                        className="border-b border-border/60 last:border-0"
-                      >
-                        <td className="py-2.5 pr-2 text-right tabular-nums text-muted-foreground">
+            <div className="space-y-3">
+              {displayedRows.map((r, i) => {
+                const survival = r.survivalRate5yr ?? 0;
+                const deathRate = 100 - survival;
+                const badge = classifyBadge(survival, r.rate);
+                const burden =
+                  r.rate * (1 - (r.survivalRate5yr ?? 100) / 100);
+                const burdenColor =
+                  burden >= 5
+                    ? "#D85A30"
+                    : burden >= 1
+                      ? "#EF9F27"
+                      : "#0F6E56";
+
+                return (
+                  <div
+                    key={r.cancerCode}
+                    className="rounded-xl border bg-white px-4 py-3"
+                    style={{ borderColor: "rgba(0,0,0,0.08)" }}
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex min-w-0 items-center gap-2">
+                        <span className="shrink-0 rounded-full bg-muted px-2 py-1 text-xs font-bold tabular-nums text-muted-foreground">
                           {i + 1}
-                        </td>
-                        <td className="py-2.5 pr-3 text-center">
-                          <span className="font-medium text-foreground">
-                            {r.cancerName}
-                          </span>
-                        </td>
-                        <td
-                          className="py-2.5 pr-2 text-right font-semibold"
+                        </span>
+                        <h4 className="min-w-0 break-keep text-base font-bold leading-tight text-foreground">
+                          {r.cancerName}
+                        </h4>
+                      </div>
+                      <div className="shrink-0 text-right">
+                        <p className="break-keep text-[11px] text-muted-foreground">
+                          암부담
+                        </p>
+                        <p
+                          className="whitespace-nowrap text-base font-bold tabular-nums"
+                          style={{ color: burdenColor }}
+                        >
+                          {burden.toFixed(1)}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="mt-3 grid grid-cols-3 gap-2">
+                      <div className="min-w-0">
+                        <p className="break-keep text-[11px] text-muted-foreground">
+                          치명도
+                        </p>
+                        <p
+                          className="whitespace-nowrap font-bold tabular-nums"
                           style={{ color: mortalityColor(deathRate) }}
                         >
                           {deathRate.toFixed(1)}%
-                        </td>
-                        <td className="py-2.5 pr-2 text-left">
-                          <div className="flex items-center gap-1.5">
-                            <div className="h-1.5 w-10 shrink-0 overflow-hidden rounded-full bg-[rgba(0,0,0,0.06)]">
-                              <div
-                                className="h-full rounded-full"
-                                style={{
-                                  width: `${Math.max(barPct, 4)}%`,
-                                  backgroundColor: "#9FE1CB",
-                                }}
-                              />
-                            </div>
-                            <div className="flex flex-col">
-                              <span className="text-[12px] font-medium tabular-nums text-foreground">
-                                {ratePct(r.rate)}
-                              </span>
-                              <span className="text-[10px] tabular-nums text-muted-foreground">
-                                {Math.round(r.rate)}명/10만명
-                              </span>
-                            </div>
-                          </div>
-                        </td>
-                        <td className="py-2.5 pr-0 text-left">
-                          <div className="flex items-center gap-1.5">
-                            <div className="h-1.5 w-10 shrink-0 overflow-hidden rounded-full bg-[rgba(0,0,0,0.06)]">
-                              <div
-                                className="h-full rounded-full"
-                                style={{
-                                  width: `${Math.min((burden / maxBurden) * 100, 100)}%`,
-                                  backgroundColor: burdenColor,
-                                }}
-                              />
-                            </div>
-                            <span
-                              className="text-[12px] font-medium tabular-nums"
-                              style={{ color: burdenColor }}
-                            >
-                              {burden.toFixed(1)}
-                            </span>
-                          </div>
-                          <div className="mt-0.5">
-                            <span
-                              className={`inline-block rounded-full px-2 py-0.5 text-[10px] font-medium ${
-                                COLOR_CHIP_CLASS[badge.color]
-                              }`}
-                            >
-                              {badge.label}
-                            </span>
-                          </div>
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
+                        </p>
+                      </div>
+                      <div className="min-w-0">
+                        <p className="break-keep text-[11px] text-muted-foreground">
+                          빈도
+                        </p>
+                        <p className="whitespace-nowrap font-bold tabular-nums text-foreground">
+                          {ratePct(r.rate)}
+                        </p>
+                        <p className="whitespace-nowrap text-[11px] tabular-nums text-muted-foreground">
+                          {Math.round(r.rate)}명/10만명
+                        </p>
+                      </div>
+                      <div className="min-w-0">
+                        <p className="break-keep text-[11px] text-muted-foreground">
+                          분류
+                        </p>
+                        <span
+                          className={`inline-block break-keep rounded-full px-2 py-0.5 text-[10px] font-medium ${
+                            COLOR_CHIP_CLASS[badge.color]
+                          }`}
+                        >
+                          {badge.label}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -788,17 +758,6 @@ function PrintBarChart({
         );
       })}
     </svg>
-  );
-}
-
-/** 정렬 방향 아이콘 (asc=값 큰 순→ChevronDown, desc=값 작은 순→ChevronUp) */
-function SortIcon({ active, dir }: { active: boolean; dir: SortDir }) {
-  const Icon = active ? (dir === "asc" ? ChevronDown : ChevronUp) : ChevronDown;
-  return (
-    <Icon
-      className={`h-3 w-3 ${active ? "text-foreground" : ""}`}
-      style={active ? undefined : { opacity: 0.3 }}
-    />
   );
 }
 
