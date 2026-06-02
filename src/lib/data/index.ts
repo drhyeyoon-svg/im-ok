@@ -13,6 +13,8 @@ import lifeTableRaw from "./lifeTable.json";
 import cancersRaw from "./cancers.json";
 import screeningRaw from "./screening.json";
 import cancerGuideRaw from "./cancerGuide.json";
+import riskFactorsRaw from "./riskFactors.json";
+import type { RiskFactor } from "../types";
 
 /**
  * 빌드타임 파이프라인(scripts/parseData.ts)이 CSV로부터 생성한 데이터셋.
@@ -24,6 +26,7 @@ export const LIFE_TABLE = lifeTableRaw as LifeTableRow[];
 export const CANCERS = cancersRaw as CancerMeta[];
 export const SCREENING_GUIDES = screeningRaw as ScreeningGuide[];
 export const CANCER_GUIDE = cancerGuideRaw as CancerGuideMap;
+export const RISK_FACTORS = riskFactorsRaw as RiskFactor[];
 
 const CANCER_META_MAP: Record<string, CancerMeta> = Object.fromEntries(
   CANCERS.map((c) => [c.code, c])

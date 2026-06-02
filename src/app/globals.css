@@ -63,15 +63,55 @@
 }
 
 @media print {
-  @page {
-    margin: 10mm;
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
-  html,
+
   body {
-    background: #fff;
+    background: white !important;
   }
-  .print-color-exact {
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
+
+  @page {
+    margin: 14mm 12mm;
+    size: A4;
+  }
+
+  /* 큰 카드(section)는 페이지 걸침 허용 — avoid 걸지 않음 */
+
+  /* 끊기면 안 되는 작은 단위만 보호 */
+  tr {
+    break-inside: avoid !important;
+  }
+
+  /* 호발암 TOP5 각 항목, 가이드 리스트 항목 */
+  .space-y-3\.5 > div,
+  .space-y-4 > li,
+  .divide-y > li {
+    break-inside: avoid !important;
+  }
+
+  /* 한눈에 보기 타일 3개 그리드: 타일 단위 보호 */
+  .grid > div {
+    break-inside: avoid !important;
+  }
+
+  /* 차트/도넛은 통째로 보호 */
+  .recharts-wrapper,
+  canvas {
+    break-inside: avoid !important;
+  }
+
+  /* 제목은 바로 다음 내용과 같은 페이지에 */
+  h2, h3, p[class*="uppercase"] {
+    break-after: avoid !important;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print\:block {
+    display: block !important;
   }
 }

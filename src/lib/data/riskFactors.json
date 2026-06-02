@@ -1,0 +1,82 @@
+[
+    {
+      "id": "smoking",
+      "icon": "🚬",
+      "label": "흡연",
+      "sexFilter": null,
+      "desc": "흡연은 발암물질이 혈류를 통해 전신에 영향을 미쳐 다양한 암의 위험을 높입니다.",
+      "cancerCodes": ["lung", "bladder", "esophagus", "kidney", "pancreas", "oral", "stomach"]
+    },
+    {
+      "id": "alcohol",
+      "icon": "🍺",
+      "label": "음주",
+      "sexFilter": null,
+      "desc": "알코올은 간 독성 및 발암물질 대사 장애를 통해 여러 암의 위험을 높입니다. 흡연과 병행 시 위험이 배가됩니다.",
+      "cancerCodes": ["liver", "esophagus", "oral", "colon"]
+    },
+    {
+      "id": "hepatitis",
+      "icon": "🦠",
+      "label": "B·C형 간염 / 간경변",
+      "sexFilter": null,
+      "desc": "만성 B·C형 간염과 간경변은 간암의 가장 강력한 위험인자입니다. 항바이러스 치료로 위험을 크게 낮출 수 있습니다.",
+      "cancerCodes": ["liver"]
+    },
+    {
+      "id": "hpv",
+      "icon": "🔬",
+      "label": "HPV 감염",
+      "sexFilter": "F",
+      "desc": "인유두종바이러스(HPV) 감염은 자궁경부암의 주요 원인입니다. 백신 접종과 정기 검진으로 예방 가능합니다.",
+      "cancerCodes": ["cervix"]
+    },
+    {
+      "id": "familyHistory",
+      "icon": "🧬",
+      "label": "가족력",
+      "sexFilter": null,
+      "desc": "직계 가족(부모·형제·자녀)에게 암이 있었다면 유전적 소인이나 공유 환경으로 인해 위험이 높아질 수 있습니다.",
+      "cancerCodes": ["colon", "breast", "ovary", "stomach", "pancreas", "prostate"]
+    },
+    {
+      "id": "obesity",
+      "icon": "⚖️",
+      "label": "비만",
+      "sexFilter": null,
+      "desc": "비만은 만성 염증, 호르몬 불균형, 인슐린 저항성을 통해 여러 암의 위험을 높입니다.",
+      "cancerCodes": ["colon", "breast", "uterus", "kidney", "pancreas", "esophagus"]
+    },
+    {
+      "id": "diabetes",
+      "icon": "🩸",
+      "label": "당뇨",
+      "sexFilter": null,
+      "desc": "고인슐린혈증과 만성 고혈당은 세포 증식을 촉진해 특정 암의 위험을 높입니다.",
+      "cancerCodes": ["pancreas", "liver", "colon", "uterus"]
+    },
+    {
+      "id": "helicobacter",
+      "icon": "🧫",
+      "label": "헬리코박터 감염",
+      "sexFilter": null,
+      "desc": "헬리코박터 파일로리 감염은 위암의 주요 위험인자입니다. 제균 치료로 위암 발생 위험을 낮출 수 있습니다.",
+      "cancerCodes": ["stomach"]
+    },
+    {
+      "id": "ibd",
+      "icon": "🫁",
+      "label": "염증성 장질환",
+      "sexFilter": null,
+      "desc": "궤양성 대장염·크론병 등 염증성 장질환은 장기적인 장 점막 염증으로 대장암 위험을 높입니다. 정기적인 대장내시경 추적이 필요합니다.",
+      "cancerCodes": ["colon"]
+    },
+    {
+      "id": "radiation",
+      "icon": "☢️",
+      "label": "방사선·발암물질 노출",
+      "sexFilter": null,
+      "desc": "방사선(의료·직업·환경), 석면, 벤젠, 라돈 등 발암물질에 노출된 경우 특정 암 위험이 높아집니다.",
+      "cancerCodes": ["lung", "leukemia", "bladder", "brain"]
+    }
+  ]

@@ -2,7 +2,7 @@
 
 import * as React from "react";
 
-import { CANCER_GUIDE, INCIDENCE, LIFE_TABLE, SURVIVAL } from "@/lib/data";
+import { CANCER_GUIDE, INCIDENCE, LIFE_TABLE, SURVIVAL, RISK_FACTORS } from "@/lib/data";
 import { getIncidenceByAge } from "@/lib/calculator";
 import { COLOR_HEX } from "@/lib/colors";
 import type { CancerMeta, Sex } from "@/lib/types";
@@ -138,37 +138,37 @@ export function GuideTab({ age, sex }: GuideTabProps) {
     },
   ];
 
-  // ── 위험인자 있을 때 상담 (조건부) ──
-  const conditional: GuideEntry[] = [
-    {
-      name: "저선량 흉부 CT (폐암)",
-      cycle: "상담",
-      color: "coral",
-      desc: "30갑년 이상 흡연력 등 흡연 위험인자가 있는 만 54~74세의 경우, 의사와 상담을 권장합니다.",
-      show: age >= 54 && age <= 74,
-    },
-    {
-      name: "췌장 정밀검사 상담",
-      cycle: "상담",
-      color: "amber",
-      desc: "췌장암 가족력, 만성 췌장염, 당뇨 등 위험인자가 있는 경우 의사와 상담을 권장합니다.",
-      show: age >= 40,
-    },
-    {
-      name: "갑상선 초음파 상담",
-      cycle: "상담",
-      color: "teal",
-      desc: "목에서 결절이 만져지거나 갑상선암 가족력 등 특이 소견이 있는 경우 의사와 상담을 권장합니다.",
-      show: true,
-    },
-    {
-      name: "PSA 검사 (전립선암)",
-      cycle: "상담",
-      color: "blue",
-      desc: "만 50세 이상 남성의 경우, 검사의 이득과 한계를 의사와 상담한 뒤 시행 여부를 결정하는 것을 권장합니다.",
-      show: sex === "M" && age >= 50,
-    },
-  ];
+  const [selectedFactor, setSelectedFactor] = React.useState<string | null>(null);
+
+  const filteredFactors = React.useMemo(
+    () => RISK_FACTORS.filter((f) => f.sexFilter === null || f.sexFilter === sex),
+    [sex]
+  );
+
+  const factorCancers = React.useMemo(() => {
+    if (!selectedFactor) return [];
+    const factor = filteredFactors.find((f) => f.id === selectedFactor);
+    if (!factor) return [];
+
+    const incidenceData = getIncidenceByAge(INCIDENCE, age, sex, LIFE_TABLE, SURVIVAL);
+    const maxBurden = Math.max(
+      ...incidenceData
+        .filter((r) => factor.cancerCodes.includes(r.cancerCode))
+        .map((r) => r.rate * (1 - (r.survivalRate5yr ?? 100) / 100)),
+      1
+    );
+
+    return factor.cancerCodes
+      .map((code) => incidenceData.find((r) => r.cancerCode === code))
+      .filter(Boolean)
+      .map((r) => ({
+        ...r!,
+        burden: r!.rate * (1 - (r!.survivalRate5yr ?? 100) / 100),
+        burdenPct:
+          (r!.rate * (1 - (r!.survivalRate5yr ?? 100) / 100)) / maxBurden * 100,
+      }))
+      .sort((a, b) => b.burden - a.burden);
+  }, [selectedFactor, age, sex, filteredFactors]);
 
   const burdenTop5 = React.useMemo(() => {
     return getIncidenceByAge(INCIDENCE, age, sex, LIFE_TABLE, SURVIVAL)
@@ -197,12 +197,108 @@ export function GuideTab({ age, sex }: GuideTabProps) {
 
         <section style={cardStyle}>
           <h3 className="text-sm font-semibold text-foreground">
-            위험인자 있을 때 상담
+            위험인자별 연관 암종
           </h3>
           <p className="mb-4 mt-0.5 text-[12px] text-muted-foreground">
-            위험인자가 있는 경우 의사와 상담을 권장하는 항목입니다.
+            해당하는 위험인자를 선택하면 연관 암종과 현재 나이 기준 발생률을
+            확인할 수 있습니다.
           </p>
-          <GuideList entries={conditional} />
+          <p className="mb-4 text-[12px] leading-relaxed text-muted-foreground">
+            위험인자는 암 발생 가능성과 관련된 요인이지만, 위험인자가 있다고
+            해서 곧바로 해당 암 검사가 필요한 것은 아닙니다. 증상, 가족력, 기존
+            질환, 의사의 진찰 소견을 함께 고려해야 합니다.
+          </p>
+
+          <div className="mb-4 flex flex-wrap gap-2">
+            {filteredFactors.map((f) => (
+              <button
+                key={f.id}
+                type="button"
+                onClick={() =>
+                  setSelectedFactor(selectedFactor === f.id ? null : f.id)
+                }
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[12px] font-medium transition-colors ${
+                  selectedFactor === f.id
+                    ? "bg-teal text-white"
+                    : "bg-[var(--bg)] text-foreground hover:bg-teal-lt"
+                }`}
+              >
+                <span>{f.icon}</span>
+                <span>{f.label}</span>
+              </button>
+            ))}
+          </div>
+
+          {selectedFactor &&
+            (() => {
+              const factor = filteredFactors.find(
+                (f) => f.id === selectedFactor
+              )!;
+              return (
+                <div className="rounded-xl bg-[var(--bg)] p-4">
+                  <p className="mb-1 text-[13px] font-semibold text-foreground">
+                    {factor.icon} {factor.label}
+                  </p>
+                  <p className="mb-4 text-[12px] leading-relaxed text-muted-foreground">
+                    {factor.desc}
+                  </p>
+                  <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.08em] text-hint">
+                    연관 암종 · {age}세 {sex === "M" ? "남성" : "여성"} 기준
+                  </p>
+                  {factorCancers.length === 0 ? (
+                    <p className="text-[12px] text-muted-foreground">
+                      현재 연령·성별 기준 데이터가 없습니다.
+                    </p>
+                  ) : (
+                    <ul className="space-y-3">
+                      {factorCancers.map((r) => {
+                        const burdenColor =
+                          r.burden >= 20
+                            ? "#D85A30"
+                            : r.burden >= 5
+                              ? "#EF9F27"
+                              : "#0F6E56";
+                        return (
+                          <li key={r.cancerCode} className="space-y-1">
+                            <div className="flex items-center justify-between">
+                              <span className="text-[13px] font-medium text-foreground">
+                                {r.cancerName}
+                              </span>
+                              <div className="flex items-center gap-3 text-[12px]">
+                                <span className="text-muted-foreground">
+                                  {((r.rate / 100000) * 100).toFixed(4)}%
+                                </span>
+                                <span
+                                  className="font-semibold tabular-nums"
+                                  style={{ color: burdenColor }}
+                                >
+                                  암부담 {r.burden.toFixed(1)}
+                                </span>
+                              </div>
+                            </div>
+                            <div className="h-1.5 w-full overflow-hidden rounded-full bg-[rgba(0,0,0,0.06)]">
+                              <div
+                                className="h-full rounded-full transition-[width] duration-500"
+                                style={{
+                                  width: `${Math.max(r.burdenPct, 3)}%`,
+                                  backgroundColor: burdenColor,
+                                }}
+                              />
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  )}
+                </div>
+              );
+            })()}
+
+          {!selectedFactor && (
+            <p className="py-2 text-center text-[12px] text-hint">
+              위험인자를 선택해 주세요
+            </p>
+          )}
         </section>
       </div>
 

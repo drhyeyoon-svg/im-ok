@@ -116,11 +116,7 @@ export function getCumulativeRiskFromTable(
     const byCancer = CUMULATIVE_TABLE.table?.[sex]?.[cancerCode];
     if (!byCancer) return null;
     const capped = age > 89 ? 89 : age;
-    const val = byCancer[String(capped)];
-    if (val != null) return val;
-    // 85세 이상 등 테이블 범위 밖이면 89세 값으로 cap
-    if (age >= 85) return byCancer["89"] ?? null;
-    return null;
+    return byCancer[String(capped)] ?? null;
   } catch {
     return null;
   }

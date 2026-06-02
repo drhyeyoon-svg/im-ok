@@ -108,6 +108,41 @@ const TREND_COLOR: Record<Trend, string> = {
   flat: "#888780",
 };
 
+function CustomTooltip({
+  active,
+  payload,
+  label,
+}: {
+  active?: boolean;
+  payload?: {
+    value?: number | string;
+    payload?: { cumulShare?: number };
+  }[];
+  label?: string | number;
+}) {
+  if (!active || !payload?.length) return null;
+
+  const cumulShare = payload[0]?.payload?.cumulShare ?? 0;
+
+  return (
+    <div className="rounded-xl border border-border bg-white px-3.5 py-2.5 text-[12px] shadow-lg">
+      <p className="mb-1 font-semibold text-foreground">{label}세</p>
+      <p className="text-muted-foreground">
+        이 연령대 비중:{" "}
+        <span className="font-semibold text-foreground">
+          {Number(payload[0]?.value ?? 0).toFixed(1)}%
+        </span>
+      </p>
+      <p className="mt-1 border-t border-border/60 pt-1 text-muted-foreground">
+        이 연령대까지 누적:{" "}
+        <span className="font-semibold text-teal">
+          {cumulShare.toFixed(1)}%
+        </span>
+      </p>
+    </div>
+  );
+}
+
 export function RiskTab({ age, sex }: RiskTabProps) {
   const currentGroup = getAgeGroupFromAge(age);
 
@@ -167,22 +202,39 @@ export function RiskTab({ age, sex }: RiskTabProps) {
   );
 
   // ── 파트 B: 암종 선택 ──
-  const visibleTabs = React.useMemo(
+  const filteredTabs = React.useMemo(
     () => CANCER_TABS_BASE.filter((t) => !t.sexOnly || t.sexOnly === sex),
     [sex]
   );
-  const [selected, setSelected] = React.useState(visibleTabs[0].code);
+  const [selectedCancer, setSelectedCancer] = React.useState(
+    filteredTabs[0].code
+  );
   // 성별 변경 시 현재 선택이 목록에 없을 수 있으므로 첫 항목으로 초기화
   React.useEffect(() => {
-    setSelected(visibleTabs[0].code);
-  }, [sex, visibleTabs]);
+    setSelectedCancer(filteredTabs[0].code);
+  }, [sex, filteredTabs]);
+
+  const BURDEN_TOP5 = React.useMemo(() => {
+    return getIncidenceByAge(INCIDENCE, age, sex, LIFE_TABLE, SURVIVAL)
+      .filter((r) => r.survivalRate5yr != null && r.rate > 0)
+      .map((r) => ({
+        ...r,
+        burden: r.rate * (1 - (r.survivalRate5yr ?? 100) / 100),
+      }))
+      .sort((a, b) => b.burden - a.burden)
+      .slice(0, 5)
+      .map((r) => r.cancerCode);
+  }, [age, sex]);
+
+  const INCIDENCE_TOP5 = filteredTabs.slice(0, 5).map((t) => t.code);
 
   const selectedHasData = React.useMemo(
     () =>
       INCIDENCE.some(
-        (r) => r.cancerCode === selected && r.sex === sex && r.rate > 0
+        (r) =>
+          r.cancerCode === selectedCancer && r.sex === sex && r.rate > 0
       ),
-    [selected, sex]
+    [selectedCancer, sex]
   );
 
   const bins = React.useMemo(() => {
@@ -191,20 +243,22 @@ export function RiskTab({ age, sex }: RiskTabProps) {
         const s = groupStart(g);
         return s >= b.min && s <= b.max;
       });
-      const rates = groups.map((g) => rateAt(selected, sex, g));
+      const rates = groups.map((g) => rateAt(selectedCancer, sex, g));
       const mean = rates.length
         ? rates.reduce((a, c) => a + c, 0) / rates.length
         : 0;
       return { ...b, rate: mean };
     });
-  }, [selected, sex]);
+  }, [selectedCancer, sex]);
 
   const totalBinRate = bins.reduce((a, b) => a + b.rate, 0) || 1;
   const currentBinIdx = bins.findIndex((b) => age >= b.min && age <= b.max);
   const currentBin = bins[currentBinIdx] ?? bins[0];
   const peakBin = bins.reduce((a, b) => (b.rate > a.rate ? b : a), bins[0]);
   const currentShare = (currentBin.rate / totalBinRate) * 100;
-  const selectedRate = Math.round(rateAt(selected, sex, currentGroup));
+  const selectedRate = Math.round(
+    rateAt(selectedCancer, sex, currentGroup)
+  );
 
   const binRangeLabel =
     currentBin.label === "75+"
@@ -217,6 +271,23 @@ export function RiskTab({ age, sex }: RiskTabProps) {
     value: Number(((b.rate / totalBinRate) * 100).toFixed(1)),
     isCurrent: i === currentBinIdx,
   }));
+  const chartDataWithCumul = React.useMemo(() => {
+    let cumul = 0;
+    return chartData.map((d) => {
+      cumul += d.value;
+      return { ...d, cumulShare: Math.round(cumul * 10) / 10 };
+    });
+  }, [chartData]);
+  const printChartData = React.useMemo(
+    () =>
+      chartDataWithCumul.map(({ ageGroup, value, cumulShare }) => ({
+        ageGroup,
+        share: value,
+        cumulShare,
+      })),
+    [chartDataWithCumul]
+  );
+  const currentAgeGroup = currentBin.label;
   const chartMax = Math.max(...chartData.map((d) => d.value), 0);
 
   return (
@@ -360,7 +431,7 @@ export function RiskTab({ age, sex }: RiskTabProps) {
                                 {ratePct(r.rate)}
                               </span>
                               <span className="text-[10px] tabular-nums text-muted-foreground">
-                                {r.rate.toLocaleString()}/10만
+                                {Math.round(r.rate)}명/10만명
                               </span>
                             </div>
                           </div>
@@ -463,24 +534,59 @@ export function RiskTab({ age, sex }: RiskTabProps) {
           암종별 연령대 발생 비중
         </h3>
 
-        <div className="mb-4 flex flex-wrap gap-2">
-          {visibleTabs.map((t) => {
-            const active = selected === t.code;
-            return (
-              <button
-                key={t.code}
-                type="button"
-                onClick={() => setSelected(t.code)}
-                className={`rounded-full border px-3 py-1.5 text-[13px] font-medium transition-colors ${
-                  active
-                    ? "border-teal bg-teal text-white"
-                    : "border-border bg-surface text-muted-foreground hover:bg-muted"
-                }`}
-              >
-                {t.label}
-              </button>
-            );
-          })}
+        <div className="mb-4 space-y-2">
+          <div className="flex items-center gap-2">
+            <span className="w-16 shrink-0 text-[11px] font-bold text-hint">
+              호발암
+            </span>
+            <div className="flex flex-wrap gap-1.5">
+              {INCIDENCE_TOP5.map((code) => {
+                const tab = filteredTabs.find((t) => t.code === code);
+                if (!tab) return null;
+                return (
+                  <button
+                    key={code}
+                    type="button"
+                    onClick={() => setSelectedCancer(code)}
+                    className={`rounded-full px-3 py-1 text-[12px] font-medium transition-colors ${
+                      selectedCancer === code
+                        ? "bg-teal text-white"
+                        : "bg-[var(--bg)] text-foreground hover:bg-teal-lt"
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <span className="w-16 shrink-0 text-[11px] font-bold text-hint">
+              암부담
+            </span>
+            <div className="flex flex-wrap gap-1.5">
+              {BURDEN_TOP5.map((code) => {
+                const tab =
+                  filteredTabs.find((t) => t.code === code) ??
+                  { code, label: code };
+                return (
+                  <button
+                    key={code}
+                    type="button"
+                    onClick={() => setSelectedCancer(code)}
+                    className={`rounded-full px-3 py-1 text-[12px] font-medium transition-colors ${
+                      selectedCancer === code
+                        ? "bg-coral text-white"
+                        : "bg-[var(--bg)] text-foreground hover:bg-coral-lt"
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         <div style={cardStyle} className="space-y-4">
@@ -510,46 +616,71 @@ export function RiskTab({ age, sex }: RiskTabProps) {
               </div>
 
               {/* 연령대별 세로 막대그래프 */}
-              <div className="pt-1">
-            <ResponsiveContainer width="100%" height={200}>
-              <BarChart
-                data={chartData}
-                margin={{ top: 20, right: 8, left: -8, bottom: 0 }}
-              >
-                <CartesianGrid vertical={false} stroke="rgba(0,0,0,0.06)" />
-                <XAxis
-                  dataKey="ageGroup"
-                  tick={{ fontSize: 11, fill: "#6b6b67" }}
-                  tickLine={false}
-                  axisLine={{ stroke: "rgba(0,0,0,0.12)" }}
-                />
-                <YAxis
-                  domain={[0, Math.ceil(chartMax + 5)]}
-                  tickFormatter={(v) => `${v}%`}
-                  tick={{ fontSize: 11, fill: "#6b6b67" }}
-                  tickLine={false}
-                  axisLine={false}
-                  width={40}
-                />
-                <Tooltip
-                  cursor={{ fill: "rgba(15,110,86,0.06)" }}
-                  formatter={(value) => [`${value}%`, "전체 환자 비중"]}
-                />
-                <Bar
-                  dataKey="value"
-                  radius={[4, 4, 0, 0]}
-                  label={<CurrentLabel data={chartData} />}
-                >
-                  {chartData.map((d) => (
-                    <Cell
-                      key={d.ageGroup}
-                      fill={d.isCurrent ? BAR_TEAL : BAR_TEAL_LT}
-                    />
-                  ))}
-                </Bar>
-              </BarChart>
-            </ResponsiveContainer>
-          </div>
+              <div style={{ minHeight: 220 }}>
+                <div className="print:hidden">
+                  <ResponsiveContainer width="100%" height={200}>
+                    <BarChart
+                      data={chartDataWithCumul}
+                      margin={{ top: 20, right: 8, left: -8, bottom: 0 }}
+                    >
+                      <CartesianGrid
+                        vertical={false}
+                        stroke="rgba(0,0,0,0.06)"
+                      />
+                      <XAxis
+                        dataKey="ageGroup"
+                        tick={{ fontSize: 11, fill: "#6b6b67" }}
+                        tickLine={false}
+                        axisLine={{ stroke: "rgba(0,0,0,0.12)" }}
+                      />
+                      <YAxis
+                        domain={[0, Math.ceil(chartMax + 5)]}
+                        tickFormatter={(v) => `${v}%`}
+                        tick={{ fontSize: 11, fill: "#6b6b67" }}
+                        tickLine={false}
+                        axisLine={false}
+                        width={40}
+                      />
+                      <Tooltip
+                        cursor={{ fill: "rgba(15,110,86,0.06)" }}
+                        content={(props) => (
+                          <CustomTooltip
+                            active={props.active}
+                            payload={
+                              props.payload as unknown as
+                                | {
+                                    value?: number | string;
+                                    payload?: { cumulShare?: number };
+                                  }[]
+                                | undefined
+                            }
+                            label={props.label}
+                          />
+                        )}
+                      />
+                      <Bar
+                        dataKey="value"
+                        radius={[4, 4, 0, 0]}
+                        label={<CurrentLabel data={chartDataWithCumul} />}
+                      >
+                        {chartDataWithCumul.map((d) => (
+                          <Cell
+                            key={d.ageGroup}
+                            fill={d.isCurrent ? BAR_TEAL : BAR_TEAL_LT}
+                          />
+                        ))}
+                      </Bar>
+                    </BarChart>
+                  </ResponsiveContainer>
+                </div>
+
+                <div className="hidden print:block">
+                  <PrintBarChart
+                    data={printChartData}
+                    currentAgeGroup={currentAgeGroup}
+                  />
+                </div>
+              </div>
 
               {/* 하단 중립 안내 */}
               <p className="border-t border-border pt-3 text-[12px] leading-relaxed text-muted-foreground">
@@ -563,6 +694,100 @@ export function RiskTab({ age, sex }: RiskTabProps) {
         </div>
       </section>
     </div>
+  );
+}
+
+function PrintBarChart({
+  data,
+  currentAgeGroup,
+}: {
+  data: Array<{ ageGroup: string; share: number; cumulShare: number }>;
+  currentAgeGroup: string;
+}) {
+  const maxShare = Math.max(...data.map((d) => d.share), 1);
+  const svgWidth = 560;
+  const svgHeight = 200;
+  const paddingLeft = 36;
+  const paddingBottom = 28;
+  const paddingTop = 16;
+  const paddingRight = 12;
+  const chartWidth = svgWidth - paddingLeft - paddingRight;
+  const chartHeight = svgHeight - paddingBottom - paddingTop;
+  const barWidth = Math.floor(chartWidth / data.length) - 4;
+
+  return (
+    <svg
+      width={svgWidth}
+      height={svgHeight}
+      viewBox={`0 0 ${svgWidth} ${svgHeight}`}
+      style={{ display: "block", width: "100%", maxWidth: svgWidth }}
+    >
+      {[0.25, 0.5, 0.75, 1].map((ratio) => {
+        const y = paddingTop + chartHeight * (1 - ratio);
+        const label = `${Math.round(maxShare * ratio)}%`;
+        return (
+          <g key={ratio}>
+            <line
+              x1={paddingLeft}
+              y1={y}
+              x2={svgWidth - paddingRight}
+              y2={y}
+              stroke="rgba(0,0,0,0.07)"
+              strokeWidth={0.5}
+            />
+            <text
+              x={paddingLeft - 4}
+              y={y + 4}
+              textAnchor="end"
+              fontSize={9}
+              fill="#a0a09a"
+            >
+              {label}
+            </text>
+          </g>
+        );
+      })}
+
+      {data.map((d, i) => {
+        const isCurrent = d.ageGroup === currentAgeGroup;
+        const barH = (d.share / maxShare) * chartHeight;
+        const x = paddingLeft + i * (chartWidth / data.length) + 2;
+        const y = paddingTop + chartHeight - barH;
+        return (
+          <g key={d.ageGroup}>
+            <rect
+              x={x}
+              y={y}
+              width={barWidth}
+              height={barH}
+              fill={isCurrent ? "#0F6E56" : "#9FE1CB"}
+              rx={2}
+            />
+            {isCurrent && (
+              <text
+                x={x + barWidth / 2}
+                y={y - 4}
+                textAnchor="middle"
+                fontSize={8}
+                fill="#0F6E56"
+                fontWeight="600"
+              >
+                현재
+              </text>
+            )}
+            <text
+              x={x + barWidth / 2}
+              y={svgHeight - paddingBottom + 12}
+              textAnchor="middle"
+              fontSize={9}
+              fill="#6b6b67"
+            >
+              {d.ageGroup}
+            </text>
+          </g>
+        );
+      })}
+    </svg>
   );
 }
 

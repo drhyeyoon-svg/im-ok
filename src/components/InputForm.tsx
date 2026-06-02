@@ -3,7 +3,6 @@
 import * as React from "react";
 import { useRouter } from "next/navigation";
 
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
@@ -40,11 +39,16 @@ export function InputForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-[20px] border border-border bg-surface p-7 sm:p-8"
+      className="rounded-[20px] border bg-white p-6"
+      style={{ borderWidth: "0.5px", borderColor: "rgba(0,0,0,0.08)" }}
     >
-      <div className="space-y-7">
-        <div className="space-y-2.5">
-          <Label htmlFor="age" className="text-[15px]">
+      <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.08em] text-hint">
+        내 정보 입력
+      </p>
+
+      <div className="flex gap-3">
+        <div className="min-w-0 flex-1 space-y-1.5">
+          <Label htmlFor="age" className="text-[13px] font-medium">
             나이
           </Label>
           <div className="relative">
@@ -53,30 +57,20 @@ export function InputForm() {
               type="number"
               inputMode="numeric"
               min={MIN_AGE}
-              placeholder="20세 이상"
+              placeholder="20"
               value={age}
               onChange={(e) => setAge(e.target.value)}
-              className="h-12 pr-9 text-lg"
+              className="h-11 pr-9"
             />
-            <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-sm text-muted-foreground">
+            <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-sm text-muted-foreground">
               세
             </span>
           </div>
-          {showAgeHint && (
-            <p className="text-xs text-destructive">
-              {MIN_AGE}세 이상으로 입력해 주세요.
-            </p>
-          )}
-          {showAge99Hint && (
-            <p className="text-xs text-muted-foreground">
-              99세 이상도 85세 이상과 동일한 값으로 계산됩니다.
-            </p>
-          )}
         </div>
 
-        <div className="space-y-2.5">
-          <Label className="text-[15px]">성별</Label>
-          <div className="grid grid-cols-2 gap-3">
+        <div className="space-y-1.5">
+          <Label className="text-[13px] font-medium">성별</Label>
+          <div className="flex gap-1.5">
             {SEX_OPTIONS.map((opt) => {
               const active = sex === opt.value;
               return (
@@ -86,9 +80,9 @@ export function InputForm() {
                   onClick={() => setSex(opt.value)}
                   aria-pressed={active}
                   className={cn(
-                    "flex h-12 items-center justify-center rounded-xl border text-[15px] font-medium transition-colors",
+                    "h-11 rounded-xl border px-3.5 text-[13px] font-medium transition-colors",
                     active
-                      ? "border-teal bg-teal-lt text-teal"
+                      ? "border-teal bg-teal text-white"
                       : "border-border bg-surface text-muted-foreground hover:bg-muted"
                   )}
                 >
@@ -98,16 +92,26 @@ export function InputForm() {
             })}
           </div>
         </div>
-
-        <Button
-          type="submit"
-          size="lg"
-          disabled={!canSubmit}
-          className="h-12 w-full rounded-xl text-base"
-        >
-          인포시트 생성
-        </Button>
       </div>
+
+      {showAgeHint && (
+        <p className="mt-2 text-xs text-destructive">
+          20세 이상으로 입력해 주세요.
+        </p>
+      )}
+      {showAge99Hint && (
+        <p className="mt-2 text-xs text-muted-foreground">
+          99세 이상은 85세 이상 통합 구간 값을 기준으로 표시됩니다.
+        </p>
+      )}
+
+      <button
+        type="submit"
+        disabled={!canSubmit}
+        className="mt-4 w-full rounded-[14px] bg-teal py-3.5 text-[15px] font-bold text-white transition-opacity disabled:opacity-40"
+      >
+        내 암 위험도 확인하기 →
+      </button>
     </form>
   );
 }

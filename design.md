@@ -3,7 +3,7 @@
 > 나이·성별을 입력하면 국가암등록통계 기반으로 암 발생률·누적 위험·검진 가이드를 한눈에 보여주는 웹앱.
 > 이 문서는 현재까지 구현된 기능/상태와 주요 수정 이력을 기록하며, **다른 PC·Cursor 세션에서도 일관되게 작업**하기 위한 참조용이다.
 
-최종 업데이트: 2026-06-01  
+최종 업데이트: 2026-06-01 (RiskTab 파트 B·인쇄·GuideTab 위험인자 섹션 반영)  
 GitHub: `https://github.com/drhyeyoon-svg/im-ok`
 
 ---
@@ -58,7 +58,7 @@ src/
 │   │   └── GuideTab.tsx
 │   └── ui/                   # shadcn classic
 ├── lib/
-│   ├── types.ts              # CancerGuideEntry 등
+│   ├── types.ts              # RiskFactor, CancerGuideEntry 등
 │   ├── ageUtils.ts
 │   ├── calculator.ts         # calcCumulativeRisk, getCumulativeRiskFromTable 등
 │   ├── lifeTable.ts
@@ -68,6 +68,7 @@ src/
 │   └── data/
 │       ├── *.json            # prebuild 생성 + 정적 메타
 │       ├── cancerGuide.json  # 암종별 확진 가이드 (정적)
+│       ├── riskFactors.json  # 위험인자 메타 (정적, GuideTab)
 │       └── index.ts
 scripts/
 ├── parseData.ts
@@ -103,9 +104,16 @@ public/data/*.csv ──(parseData.ts)──▶ incidence.json, survival.json, l
 | `lifeTable.json` | 생명표(5세 연령군) |
 | `cumulativeRiskTable.json` | 0세~연령군 끝 **현재까지 누적** lookup (M/F × 20~89세 × 18암종) |
 | `cancerGuide.json` | 암종별 검진/확진/포인트 (`CANCER_GUIDE`) |
+| `riskFactors.json` | 위험인자 목록 (`RISK_FACTORS`) — icon, label, sexFilter, desc, cancerCodes |
 | `cancers.json`, `screening.json` | 메타·검진 정적 데이터 |
 
 > `cumulativeRiskTable.json`은 `.gitignore` 제외(커밋 포함). clone 후 `prebuild`로 재생성 가능.
+
+### 정적 메타 타입 (`types.ts` / `data/index.ts`)
+| export | 설명 |
+|--------|------|
+| `CANCER_GUIDE` | `CancerGuideMap` — 암종별 검진/확진/포인트 |
+| `RISK_FACTORS` | `RiskFactor[]` — id, icon, label, sexFilter, desc, cancerCodes |
 
 ---
 
@@ -146,7 +154,17 @@ public/data/*.csv ──(parseData.ts)──▶ incidence.json, survival.json, l
 ### 5.2 결과 (`result/page.tsx`)
 - `isValid`: `age>=20`, 정수, `sex` M/F.
 - 헤더 아래 **85세+ amber 배너** (`print:hidden`). 99세+ 추가 1줄.
-- 탭 3개 + PDF 인쇄(전 탭 순차 출력).
+- 탭 3개 + **PDF 저장** (`window.print()`).
+  - 클릭 시 `alert`: 인쇄 설정에서 **배경 그래픽(배경 색상)** 켜야 색상 출력됨 안내.
+- **인쇄용 블록** (`hidden print:block`): 탭 UI 숨기고 3탭 순서대로 출력.
+  - `PrintSection`: `first` prop — 첫 섹션(전체 개요)은 `breakBefore: avoid` + `marginTop: 16px`, 2·3번째부터 `breakBefore: page`.
+- ⓘ 앱 소개 모달, footer 면책·개발자 표기 (`print:hidden`).
+
+### 5.2a 인쇄 CSS (`globals.css` `@media print`)
+- 전 요소 `print-color-adjust: exact`, A4 `@page` (여백 16mm×12mm).
+- 페이지 나눔: `tr`, `li`, 카드(`borderRadius` inline), Recharts/canvas, 리스트 항목 등 `break-inside: avoid`.
+- **`section`에는 `break-inside: avoid` 미적용** — `PrintSection`의 `breakBefore`와 충돌 방지.
+- 유틸: `.print:hidden`, `.print:block`.
 
 ### 5.3 OverviewTab
 - 타일1: 전체 조발생률 `%` + "10만 명 중 N명"
@@ -164,7 +182,7 @@ public/data/*.csv ──(parseData.ts)──▶ incidence.json, survival.json, l
 | 순위 | `text-right`, `tabular-nums` |
 | 암종 | 암종명 **`text-center`**. 특성 뱃지는 **암부담 열 아래**로 이동 |
 | 사망률 | `100−생존율`. 색: ≥70% coral / 40~69% amber / <40% teal. `text-right` |
-| 빈도 | 바(`w-10`, `#9FE1CB`) + `%` + `N/10만` 2줄 |
+| 빈도 | 바(`w-10`, `#9FE1CB`) + `%` + **`{반올림}명/10만명`** 2줄 (하단 정수 반올림) |
 | 암부담 | `burden=rate×(1−생존율/100)`. 바+숫자+**특성 뱃지** |
 
 - **헤더 전체 `text-center`**. 정렬 버튼: `inline-flex` (사망률만 th `text-right` + 버튼 `ml-auto`).
@@ -174,10 +192,25 @@ public/data/*.csv ──(parseData.ts)──▶ incidence.json, survival.json, l
 - **maxBurden**은 `sortedRows` 전체 기준.
 - 오른쪽 sticky: "이 나이 호발암 TOP5"
 
-**파트 B:** `CANCER_TABS_BASE` 10종 + 성별 필터. Recharts 세로 막대, 현재 연령 `#0F6E56` + "← 현재".
+**파트 B — 암종별 연령대 발생 비중 (최신 UI)**
+
+- **암종 pill 2줄 구조** (`selectedCancer` 상태, 성별 변경 시 `filteredTabs[0]`으로 초기화):
+  - 1줄 **호발암**: `INCIDENCE_TOP5` = `CANCER_TABS_BASE` 성별 필터 후 앞 5개 → 선택 시 **teal**
+  - 2줄 **암부담**: `BURDEN_TOP5` = `getIncidenceByAge` burden 내림차순 TOP5 → 선택 시 **coral**
+- Recharts 세로 막대: 현재 연령 `#0F6E56` + "← 현재". 차트 데이터·색상·축 로직 유지.
+- **툴팁 (`CustomTooltip`)**: `getCumulativeRiskFromTable` **사용 안 함**.
+  - `chartData` → `chartDataWithCumul`에서 연령대 `value`(비중 %) 순차 합산 → `cumulShare`.
+  - 문구: **이 연령대 비중** / **이 연령대까지 누적** (`payload[0].payload.cumulShare`).
 
 ### 5.5 GuideTab
-- 섹션1~3: 국가 권고 / 위험인자 상담 / 검진 전 확인 포인트 (변경 시 주의)
+- **2컬럼 상단**
+  - 섹션1: 국가 권고 검진 (`GuideList` + 나이/성별 조건)
+  - 섹션2: **위험인자별 연관 암종** (~~조건부 상담 목록~~ 교체)
+    - `RISK_FACTORS` + `sexFilter` 필터 → pill 토글 (`selectedFactor`)
+    - 선택 시: 설명 + 연관 암종 목록 (`factorCancers`)
+    - 각 암종: 발생률(%), 암부담 수치, burden 비율 바 (색: ≥20 coral / ≥5 amber / else teal)
+    - 데이터: `getIncidenceByAge` + `factor.cancerCodes` 매칭
+- 섹션3: 검진 전 확인 포인트 (`CHECKPOINTS`)
 - **섹션4 "암 부담 TOP 5 — 확진 가이드"**
   - `burdenTop5`: **`getIncidenceByAge` 전체** → `rate>0 && survival!=null` → burden 내림차순 TOP5  
     (~~`buildInfosheet.topRisks`~~ 사용 안 함)
@@ -209,6 +242,10 @@ public/data/*.csv ──(parseData.ts)──▶ incidence.json, survival.json, l
 | 6 | 표 UI: 특성→암부담 아래, 헤더 중앙, 암종명 중앙, colgroup |
 | 7 | 입력 20세+ 무상한, 85+/99+ 배너, GuideTab 섹션4 + `cancerGuide.json` |
 | 8 | GuideTab `burdenTop5` → `getIncidenceByAge` 기준(RiskTab과 동일 소스) |
+| 9 | RiskTab 파트 B: 호발암/암부담 2줄 pill, 툴팁 누적 비중(`chartDataWithCumul`) |
+| 10 | RiskTab 빈도 하단 `{Math.round}명/10만명` 표기 |
+| 11 | PDF/인쇄: `globals.css` print 규칙, `PrintSection`+`first`, 배경 그래픽 alert |
+| 12 | `riskFactors.json` + `RiskFactor` 타입 + GuideTab 위험인자별 연관 암종 UI |
 
 ---
 

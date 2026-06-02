@@ -152,7 +152,7 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
           >
             {/* 위쪽: 현재까지 누적 (0세~현재) */}
             <p className="mb-2 text-xs leading-tight text-muted-foreground">
-              현재까지 누적 발생 확률
+              현재 연령대까지 누적 발생 확률
             </p>
             {cumulativeAll != null ? (
               <DonutRing value={cumulativeAll} color={TEAL} size={72}>
@@ -164,8 +164,9 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
             ) : (
               <p className="py-2 text-[12px] text-hint">자료없음</p>
             )}
-            <p className="mt-2 text-[11px] text-muted-foreground">
-              0세부터 지금까지
+            <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground">
+              5세 단위 통계자료 특성상 현재 나이가 속한 연령군의 끝까지
+              포함한 값입니다.
             </p>
 
             {/* 구분선 */}
@@ -189,7 +190,7 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
                   <span className="text-xs">%</span>
                 </p>
                 <p className="text-[11px] text-muted-foreground">
-                  지금부터 84세까지
+                  현재 연령대부터 84세까지
                 </p>
               </>
             )}

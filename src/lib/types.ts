@@ -76,6 +76,16 @@ export interface GuideItem extends ScreeningGuide {
   eligible: boolean;
 }
 
+/** 위험인자 (검진 가이드 등 UI 표시용) */
+export interface RiskFactor {
+  id: string;
+  icon: string;
+  label: string;
+  sexFilter: "M" | "F" | null;
+  desc: string;
+  cancerCodes: string[];
+}
+
 /** 암종별 검진/진단 가이드 항목 */
 export interface CancerGuideEntry {
   name: string;
