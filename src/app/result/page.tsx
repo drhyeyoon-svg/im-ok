@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import * as React from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ArrowLeft, Info, Printer } from "lucide-react";
+import { ArrowLeft, Info, Printer, Share2 } from "lucide-react";
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { AppInfoModal } from "@/components/AppInfoModal";
@@ -12,6 +12,7 @@ import { OverviewTab } from "@/components/tabs/OverviewTab";
 import { RiskTab } from "@/components/tabs/RiskTab";
 import { GuideTab } from "@/components/tabs/GuideTab";
 import type { Sex } from "@/lib/types";
+import { initKakao, shareKakaoResult } from "@/lib/kakaoShare";
 
 const DATA_SOURCE = "국립암센터 국가암등록통계";
 
@@ -44,6 +45,10 @@ function ResultBody() {
   React.useEffect(() => {
     if (!isValid) router.replace("/");
   }, [isValid, router]);
+
+  React.useEffect(() => {
+    if (isValid) initKakao();
+  }, [isValid]);
 
   const handleSavePdf = React.useCallback(async () => {
     const isMobile =
@@ -106,6 +111,15 @@ function ResultBody() {
     }
   }, [ageRaw, sexRaw]);
 
+  const handleKakaoShare = React.useCallback(() => {
+    const ok = shareKakaoResult({ age, sex: sexRaw as Sex });
+    if (!ok) {
+      alert(
+        "카카오톡 공유를 사용할 수 없습니다. 카카오톡 앱 또는 외부 브라우저에서 다시 시도해 주세요."
+      );
+    }
+  }, [age, sexRaw]);
+
   if (!isValid) {
     return <div className="min-h-screen bg-background" />;
   }
@@ -126,7 +140,7 @@ function ResultBody() {
             다시 입력
           </Link>
           <div className="flex flex-col items-end gap-0">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setInfoOpen(true)}
@@ -134,6 +148,14 @@ function ResultBody() {
               >
                 <Info className="h-4 w-4" />
                 앱 소개
+              </button>
+              <button
+                type="button"
+                onClick={handleKakaoShare}
+                className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
+              >
+                <Share2 className="h-4 w-4" />
+                카카오톡 공유
               </button>
               <button
                 type="button"

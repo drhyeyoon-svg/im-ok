@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { Minus, TrendingDown, TrendingUp } from "lucide-react";
 
 import { buildInfosheet } from "@/lib/infosheet";
 import { getCumulativeRiskFromTable } from "@/lib/calculator";
@@ -12,7 +13,6 @@ interface OverviewTabProps {
   sex: Sex;
 }
 
-const TEAL = "#0F6E56";
 const TREND_COLOR: Record<Trend, string> = {
   up: "#D85A30",
   down: "#378ADD",
@@ -26,10 +26,35 @@ const TREND_LABEL: Record<Trend, string> = {
 };
 
 const cardStyle: React.CSSProperties = {
-  background: "#fff",
-  border: "0.5px solid rgba(0,0,0,0.08)",
+  background: "var(--surface)",
+  border: "0.5px solid var(--border)",
   borderRadius: 12,
-  padding: "14px 16px",
+  padding: "16px 14px",
+  display: "flex",
+  flexDirection: "column",
+};
+
+const cardEyebrowStyle: React.CSSProperties = {
+  fontSize: 11,
+  fontWeight: 500,
+  color: "#0F6E56",
+  paddingBottom: 8,
+  borderBottom: "0.5px solid var(--border)",
+  marginBottom: 10,
+};
+
+const TREND_CHIP: Record<
+  Trend,
+  { bg: string; color: string; label: string; Icon: typeof TrendingUp }
+> = {
+  up: { bg: "#FAEEDA", color: "#633806", label: "증가 추세", Icon: TrendingUp },
+  down: {
+    bg: "#E1F5EE",
+    color: "#085041",
+    label: "감소 추세",
+    Icon: TrendingDown,
+  },
+  flat: { bg: "#F1EFE8", color: "#444441", label: "보합", Icon: Minus },
 };
 
 /** Canvas API로 직접 그리는 도넛 링 */
@@ -113,14 +138,11 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
   const leader = top5[0];
 
   const allRate = Math.round(overview.allRate);
-  const maxGroupRate = Math.max(
-    ...overview.incidenceByAgeGroup.map((d) => d.rate),
-    1
-  );
-  const tile1Fill = (overview.allRate / maxGroupRate) * 100;
+  const allRatePct = ((overview.allRate / 100000) * 100).toFixed(1);
+  const sexLabel = sex === "M" ? "남성" : "여성";
   const topRate = Math.max(...top5.map((r) => r.rate), 1);
-  const over85 = age >= 85; // 잔여 누적 확률 산출 기준 초과
-  const cumulativeAll = getCumulativeRiskFromTable(age, sex, "ALL"); // 현재까지 누적
+  const over85 = age >= 85;
+  const cumulativeAll = getCumulativeRiskFromTable(age, sex, "ALL");
 
   return (
     <div className="space-y-6">
@@ -129,98 +151,160 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
         <h3 className="mb-3 break-keep text-sm font-semibold text-foreground">
           한눈에 보기
         </h3>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          {/* 타일1: 전체 암 조발생률 */}
-          <div style={cardStyle} className="flex min-w-0 flex-col items-center">
-            <p className="mb-2 break-keep text-center text-xs leading-tight text-muted-foreground">
-              전체 암 조발생률
+        <div
+          className="min-w-0"
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+            gap: 10,
+          }}
+        >
+          {/* 카드 1: 올해 암 발생 위험 */}
+          <div style={cardStyle} className="min-w-0">
+            <p className="card-eyebrow break-keep" style={cardEyebrowStyle}>
+              올해 암 발생 위험
             </p>
-            <DonutRing value={tile1Fill} color={TEAL} size={72}>
-              <span className="whitespace-nowrap text-base font-bold text-foreground">
-                {ratePct(overview.allRate)}
-              </span>
-            </DonutRing>
-            <p className="mt-2 break-keep text-center text-xs leading-relaxed text-muted-foreground sm:text-[11px]">
-              10만 명 중{" "}
-              <b className="whitespace-nowrap text-foreground">{allRate}</b>명
+            <p
+              className="whitespace-nowrap tabular-nums text-foreground"
+              style={{ fontSize: 30, fontWeight: 500 }}
+            >
+              {allRatePct}%
+            </p>
+            <p
+              className="mt-1 break-keep"
+              style={{ fontSize: 12, color: "var(--muted)" }}
+            >
+              {sexLabel} {age}세 기준
+            </p>
+            <p
+              className="break-keep"
+              style={{ fontSize: 12, color: "var(--muted)" }}
+            >
+              10만명 중 {allRate}명
             </p>
           </div>
 
-          {/* 타일2: 누적 발생 확률 (위: 현재까지 / 아래: 잔여) */}
-          <div
-            style={cardStyle}
-            className="flex min-w-0 flex-col items-center justify-center text-center"
-          >
-            <p className="mb-2 break-keep text-xs leading-tight text-muted-foreground">
-              현재 연령대까지 누적 발생 확률
-            </p>
-            {cumulativeAll != null ? (
-              <DonutRing value={cumulativeAll} color={TEAL} size={72}>
-                <span className="whitespace-nowrap text-lg font-bold text-foreground">
-                  {fmtPct(cumulativeAll)}
-                  <span className="text-xs">%</span>
-                </span>
-              </DonutRing>
-            ) : (
-              <p className="py-2 text-[12px] text-hint">자료없음</p>
-            )}
-            <p className="mt-2 break-keep text-xs leading-relaxed text-muted-foreground">
-              5세 단위 통계자료 특성상 현재 나이가 속한 연령군의 끝까지
-              포함한 값입니다.
-            </p>
-
-            {/* 구분선 */}
-            <div className="my-3 h-px w-full bg-border" />
-
-            {/* 아래쪽: 잔여 누적 (링 없이 숫자+텍스트) */}
-            <p className="break-keep text-xs leading-tight text-muted-foreground">
-              잔여 누적 발생 확률
+          {/* 카드 2: {age}세까지 암 발생 위험 */}
+          <div style={cardStyle} className="min-w-0">
+            <p className="card-eyebrow break-keep" style={cardEyebrowStyle}>
+              {age}세까지 암 발생 위험
             </p>
             {over85 ? (
-              <p className="break-keep px-1 pt-1 text-xs leading-relaxed text-muted-foreground">
-                해당 연령대는 누적 확률 산출 기준을 초과합니다
-              </p>
-            ) : (
               <>
                 <p
-                  className="mt-0.5 whitespace-nowrap text-lg font-bold"
-                  style={{ color: "#5DCAA5" }}
+                  className="tabular-nums text-foreground"
+                  style={{ fontSize: 30, fontWeight: 500 }}
                 >
-                  {fmtPct(overview.residualRiskTo84)}
-                  <span className="text-xs">%</span>
+                  –
                 </p>
-                <p className="break-keep text-xs leading-relaxed text-muted-foreground sm:text-[11px]">
-                  현재 연령대부터 84세까지
+                <p
+                  className="mt-1 break-keep"
+                  style={{ fontSize: 12, color: "var(--muted)" }}
+                >
+                  85세 이상은 누적 산출 기준 초과
                 </p>
               </>
+            ) : cumulativeAll != null ? (
+              <>
+                <p
+                  className="whitespace-nowrap tabular-nums text-foreground"
+                  style={{ fontSize: 30, fontWeight: 500 }}
+                >
+                  {cumulativeAll.toFixed(0)}%
+                </p>
+                <p
+                  className="mt-1 break-keep"
+                  style={{ fontSize: 12, color: "var(--muted)" }}
+                >
+                  태어나서 지금까지 누적
+                </p>
+                <div
+                  className="my-3"
+                  style={{
+                    height: 0.5,
+                    background: "var(--border)",
+                  }}
+                />
+                <div className="flex items-end justify-between gap-2">
+                  <div className="min-w-0">
+                    <p
+                      className="break-keep"
+                      style={{ fontSize: 11, color: "var(--muted)" }}
+                    >
+                      앞으로 암 발생 위험
+                    </p>
+                    <p
+                      className="break-keep"
+                      style={{ fontSize: 10, color: "var(--hint)" }}
+                    >
+                      지금부터 84세까지
+                    </p>
+                  </div>
+                  <p
+                    className="shrink-0 whitespace-nowrap tabular-nums"
+                    style={{
+                      fontSize: 18,
+                      fontWeight: 500,
+                      color: "#5DCAA5",
+                    }}
+                  >
+                    {overview.residualRiskTo84.toFixed(0)}%
+                  </p>
+                </div>
+              </>
+            ) : (
+              <p style={{ fontSize: 12, color: "var(--hint)" }}>자료없음</p>
             )}
           </div>
 
-          {/* 타일3: 발생 1위 암종 */}
-          <div
-            style={cardStyle}
-            className="flex min-w-0 flex-col items-center justify-center"
-          >
-            <p className="mb-2 break-keep text-center text-xs leading-tight text-muted-foreground">
-              발생 1위 암종
+          {/* 카드 3: 이 나이대 가장 흔한 암 */}
+          <div style={cardStyle} className="min-w-0">
+            <p className="card-eyebrow break-keep" style={cardEyebrowStyle}>
+              이 나이대 가장 흔한 암
             </p>
             {leader && (
               <>
-                <span
-                  className="mb-1 inline-flex h-6 items-center rounded-full px-2 text-[11px] font-semibold text-white"
-                  style={{ backgroundColor: COLOR_HEX[leader.color] }}
+                <p
+                  className="min-w-0 break-keep leading-tight text-foreground"
+                  style={{ fontSize: 28, fontWeight: 500 }}
                 >
-                  TOP 1
-                </span>
-                <span className="min-w-0 break-keep text-center text-[15px] font-bold leading-tight text-foreground">
                   {leader.cancerName}
-                </span>
-                <span className="mt-1 whitespace-nowrap text-lg font-bold text-teal">
-                  {ratePct(leader.rate)}
-                </span>
-                <span className="whitespace-nowrap text-xs leading-relaxed text-muted-foreground sm:text-[11px]">
-                  {leader.rate.toLocaleString()}명/10만명
-                </span>
+                </p>
+                <p
+                  className="mt-1 whitespace-nowrap tabular-nums"
+                  style={{ fontSize: 12, color: "var(--muted)" }}
+                >
+                  {(leader.rate / 100000 * 100).toFixed(3)}% ·{" "}
+                  {Math.round(leader.rate)}명/10만
+                </p>
+                {(() => {
+                  const chip = TREND_CHIP[leader.trend];
+                  const ChipIcon = chip.Icon;
+                  return (
+                    <span
+                      className="inline-flex items-center"
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: 3,
+                        fontSize: 11,
+                        fontWeight: 500,
+                        padding: "3px 8px",
+                        borderRadius: 20,
+                        marginTop: 8,
+                        background: chip.bg,
+                        color: chip.color,
+                      }}
+                    >
+                      <ChipIcon
+                        className="shrink-0"
+                        style={{ width: 12, height: 12 }}
+                        aria-hidden
+                      />
+                      {chip.label}
+                    </span>
+                  );
+                })()}
               </>
             )}
           </div>
