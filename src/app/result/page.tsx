@@ -12,7 +12,7 @@ import { OverviewTab } from "@/components/tabs/OverviewTab";
 import { RiskTab } from "@/components/tabs/RiskTab";
 import { GuideTab } from "@/components/tabs/GuideTab";
 import type { Sex } from "@/lib/types";
-import { shareKakaoResult } from "@/lib/kakaoShare";
+import { shareResultLink } from "@/lib/shareLink";
 
 const DATA_SOURCE = "국립암센터 국가암등록통계";
 
@@ -110,6 +110,10 @@ function ResultBody() {
     }
   }, [ageRaw, sexRaw]);
 
+  const handleShareLink = React.useCallback(async () => {
+    await shareResultLink({ age, sex: sexRaw as Sex });
+  }, [age, sexRaw]);
+
   if (!isValid) {
     return <div className="min-h-screen bg-background" />;
   }
@@ -144,14 +148,11 @@ function ResultBody() {
             <div className="grid grid-cols-2 gap-2">
               <button
                 type="button"
-                onClick={async () => {
-                  console.log("[Kakao] button clicked");
-                  await shareKakaoResult({ age, sex });
-                }}
+                onClick={handleShareLink}
                 className={`${actionBtnClass} relative z-10 w-full`}
               >
                 <Share2 className="h-4 w-4 shrink-0" />
-                카톡 공유
+                공유하기
               </button>
               <button
                 type="button"
@@ -166,8 +167,7 @@ function ResultBody() {
               </button>
             </div>
             <p className="text-center text-[11px] leading-relaxed text-hint">
-              카카오톡 안에서 저장이 안 되면, 우측 상단 메뉴에서 외부
-              브라우저로 열기 후 다시 시도해 주세요.
+              공유 메뉴가 없으면 링크가 자동으로 복사됩니다.
             </p>
           </div>
 
@@ -191,14 +191,11 @@ function ResultBody() {
               </button>
               <button
                 type="button"
-                onClick={async () => {
-                  console.log("[Kakao] button clicked");
-                  await shareKakaoResult({ age, sex });
-                }}
+                onClick={handleShareLink}
                 className={`${actionBtnClass} relative z-10`}
               >
                 <Share2 className="h-4 w-4 shrink-0" />
-                카카오톡 공유
+                결과 링크 공유
               </button>
               <button
                 type="button"
