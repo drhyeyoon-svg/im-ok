@@ -1,100 +1,97 @@
-import type { Sex } from "@/lib/types";
+export async function waitForKakao(maxWaitMs = 3000): Promise<boolean> {
+  if (typeof window === "undefined") return false;
 
-declare global {
-  interface Window {
-    Kakao?: {
-      init: (key: string) => void;
-      isInitialized: () => boolean;
-      Share: {
-        sendDefault: (settings: KakaoFeedSettings) => void;
-      };
-    };
+  const start = Date.now();
+  while (!window.Kakao && Date.now() - start < maxWaitMs) {
+    await new Promise((resolve) => setTimeout(resolve, 100));
   }
+
+  return Boolean(window.Kakao);
 }
 
-type KakaoFeedSettings = {
-  objectType: "feed";
-  content: {
-    title: string;
-    description: string;
-    imageUrl: string;
-    link: {
-      mobileWebUrl: string;
-      webUrl: string;
-    };
-  };
-  buttons?: Array<{
-    title: string;
-    link: {
-      mobileWebUrl: string;
-      webUrl: string;
-    };
-  }>;
-};
+export async function initKakao(): Promise<boolean> {
+  if (typeof window === "undefined") return false;
 
-const KAKAO_JS_KEY = process.env.NEXT_PUBLIC_KAKAO_JS_KEY;
+  const key = process.env.NEXT_PUBLIC_KAKAO_JS_KEY;
 
-/** Kakao JavaScript SDK 초기화 (중복 init 방지) */
-export function initKakao(): boolean {
-  if (typeof window === "undefined" || !window.Kakao) {
+  console.log("[Kakao] env key exists:", Boolean(key));
+  console.log("[Kakao] current origin:", window.location.origin);
+
+  if (!key) {
+    console.error("[Kakao] NEXT_PUBLIC_KAKAO_JS_KEY is missing");
+    alert("카카오 JavaScript 키가 설정되어 있지 않습니다.");
+    return false;
+  }
+
+  const loaded = await waitForKakao();
+
+  console.log("[Kakao] SDK loaded:", loaded);
+  console.log("[Kakao] window.Kakao:", window.Kakao);
+
+  if (!loaded || !window.Kakao) {
+    console.error("[Kakao] SDK is not loaded");
+    alert("카카오 SDK를 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.");
     return false;
   }
 
   if (!window.Kakao.isInitialized()) {
-    if (!KAKAO_JS_KEY) {
-      console.error("NEXT_PUBLIC_KAKAO_JS_KEY is not set");
-      return false;
-    }
-    window.Kakao.init(KAKAO_JS_KEY);
+    window.Kakao.init(key);
+    console.log("[Kakao] initialized");
+  } else {
+    console.log("[Kakao] already initialized");
   }
 
-  return window.Kakao.isInitialized();
+  return true;
 }
 
-/** 결과 페이지 카카오톡 공유 */
-export function shareKakaoResult({
-  age,
-  sex,
-}: {
+export async function shareKakaoResult(params: {
   age: number;
-  sex: Sex;
-}): boolean {
-  if (!initKakao() || !window.Kakao?.Share) {
-    return false;
+  sex: "M" | "F";
+}): Promise<void> {
+  console.log("[Kakao] shareKakaoResult clicked", params);
+
+  const ok = await initKakao();
+
+  if (!ok || !window.Kakao) {
+    console.error("[Kakao] init failed");
+    return;
   }
 
+  const { age, sex } = params;
   const sexLabel = sex === "M" ? "남성" : "여성";
-  const origin =
-    typeof window !== "undefined" ? window.location.origin : "";
-  const shareUrl = `${origin}/result?age=${age}&sex=${sex}`;
-  const imageUrl = `${origin}/og-image.png`;
+  const url = `${window.location.origin}/result?age=${age}&sex=${sex}`;
+  const imageUrl = `${window.location.origin}/og-image.png`;
+
+  console.log("[Kakao] share url:", url);
+  console.log("[Kakao] image url:", imageUrl);
 
   try {
     window.Kakao.Share.sendDefault({
       objectType: "feed",
       content: {
-        title: `암 위험 인포시트 · ${age}세 ${sexLabel}`,
+        title: `암·OK | ${age}세 ${sexLabel} 암 위험 인포시트`,
         description:
-          "나이·성별 기반 암 발생률, 누적 위험도, 검진 가이드를 확인해 보세요.",
+          "국가암등록통계 기반으로 나이·성별별 암 발생 위험과 검진 가이드를 확인해보세요.",
         imageUrl,
         link: {
-          mobileWebUrl: shareUrl,
-          webUrl: shareUrl,
+          mobileWebUrl: url,
+          webUrl: url,
         },
       },
       buttons: [
         {
           title: "결과 보기",
           link: {
-            mobileWebUrl: shareUrl,
-            webUrl: shareUrl,
+            mobileWebUrl: url,
+            webUrl: url,
           },
         },
       ],
     });
-    return true;
+
+    console.log("[Kakao] sendDefault called");
   } catch (error) {
-    console.error("카카오톡 공유 중 오류:", error);
-    return false;
+    console.error("[Kakao] share failed:", error);
+    alert("카카오톡 공유에 실패했습니다. 잠시 후 다시 시도해 주세요.");
   }
 }

@@ -29,19 +29,21 @@ const cardStyle: React.CSSProperties = {
   background: "var(--surface)",
   border: "0.5px solid var(--border)",
   borderRadius: 12,
-  padding: "16px 14px",
   display: "flex",
   flexDirection: "column",
 };
 
-const cardEyebrowStyle: React.CSSProperties = {
-  fontSize: 11,
-  fontWeight: 500,
-  color: "#0F6E56",
-  paddingBottom: 8,
-  borderBottom: "0.5px solid var(--border)",
-  marginBottom: 10,
-};
+const cardShellClass =
+  "flex min-h-[154px] min-w-0 flex-col p-4 sm:min-h-[174px] sm:p-5";
+
+const cardTitleClass =
+  "mb-3 break-keep border-b border-border/50 pb-2.5 text-sm font-semibold tracking-[-0.01em] text-teal";
+
+const cardBigNumClass =
+  "mt-2 whitespace-nowrap text-[28px] font-extrabold tabular-nums tracking-tight text-foreground sm:mt-3 sm:text-[32px]";
+
+const cardSubClass =
+  "break-keep text-xs leading-relaxed text-muted-foreground";
 
 const TREND_CHIP: Record<
   Trend,
@@ -151,154 +153,85 @@ export function OverviewTab({ age, sex }: OverviewTabProps) {
         <h3 className="mb-3 break-keep text-sm font-semibold text-foreground">
           한눈에 보기
         </h3>
-        <div
-          className="min-w-0"
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-            gap: 10,
-          }}
-        >
+        <div className="grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4 lg:gap-5">
           {/* 카드 1: 올해 암 발생 위험 */}
-          <div style={cardStyle} className="min-w-0">
-            <p className="card-eyebrow break-keep" style={cardEyebrowStyle}>
-              올해 암 발생 위험
-            </p>
-            <p
-              className="whitespace-nowrap tabular-nums text-foreground"
-              style={{ fontSize: 30, fontWeight: 500 }}
-            >
-              {allRatePct}%
-            </p>
-            <p
-              className="mt-1 break-keep"
-              style={{ fontSize: 12, color: "var(--muted)" }}
-            >
-              {sexLabel} {age}세 기준
-            </p>
-            <p
-              className="break-keep"
-              style={{ fontSize: 12, color: "var(--muted)" }}
-            >
-              10만명 중 {allRate}명
-            </p>
+          <div style={cardStyle} className={cardShellClass}>
+            <p className={cardTitleClass}>올해 암 발생 위험</p>
+            <p className={cardBigNumClass}>{allRatePct}%</p>
+            <div className="mt-3 space-y-1">
+              <p className={cardSubClass}>
+                {age}세 {sexLabel} 10만 명 중
+              </p>
+              <p className={`${cardSubClass} font-medium text-foreground`}>
+                약 {allRate}명
+              </p>
+            </div>
           </div>
 
-          {/* 카드 2: {age}세까지 암 발생 위험 */}
-          <div style={cardStyle} className="min-w-0">
-            <p className="card-eyebrow break-keep" style={cardEyebrowStyle}>
-              {age}세까지 암 발생 위험
-            </p>
+          {/* 카드 2: {age}세까지 누적 암 위험 */}
+          <div style={cardStyle} className={cardShellClass}>
+            <p className={cardTitleClass}>{age}세까지 누적 암 위험</p>
             {over85 ? (
               <>
-                <p
-                  className="tabular-nums text-foreground"
-                  style={{ fontSize: 30, fontWeight: 500 }}
-                >
-                  –
-                </p>
-                <p
-                  className="mt-1 break-keep"
-                  style={{ fontSize: 12, color: "var(--muted)" }}
-                >
+                <p className={cardBigNumClass}>–</p>
+                <p className={`${cardSubClass} mt-3`}>
                   85세 이상은 누적 산출 기준 초과
                 </p>
               </>
             ) : cumulativeAll != null ? (
               <>
-                <p
-                  className="whitespace-nowrap tabular-nums text-foreground"
-                  style={{ fontSize: 30, fontWeight: 500 }}
-                >
+                <p className={cardBigNumClass}>
                   {cumulativeAll.toFixed(0)}%
                 </p>
-                <p
-                  className="mt-1 break-keep"
-                  style={{ fontSize: 12, color: "var(--muted)" }}
-                >
-                  태어나서 지금까지 누적
-                </p>
-                <div
-                  className="my-3"
-                  style={{
-                    height: 0.5,
-                    background: "var(--border)",
-                  }}
-                />
+                <p className={`${cardSubClass} mt-3`}>태어나서 지금까지</p>
+                <div className="my-3 h-px bg-border/60" />
                 <div className="flex items-end justify-between gap-2">
-                  <div className="min-w-0">
-                    <p
-                      className="break-keep"
-                      style={{ fontSize: 11, color: "var(--muted)" }}
-                    >
+                  <div className="min-w-0 space-y-1">
+                    <p className="break-keep text-xs font-medium leading-tight text-muted-foreground">
                       앞으로 암 발생 위험
                     </p>
-                    <p
-                      className="break-keep"
-                      style={{ fontSize: 10, color: "var(--hint)" }}
-                    >
+                    <p className="break-keep text-[11px] leading-relaxed text-hint">
                       지금부터 84세까지
                     </p>
                   </div>
                   <p
-                    className="shrink-0 whitespace-nowrap tabular-nums"
-                    style={{
-                      fontSize: 18,
-                      fontWeight: 500,
-                      color: "#5DCAA5",
-                    }}
+                    className="shrink-0 whitespace-nowrap text-lg font-bold tabular-nums"
+                    style={{ color: "#5DCAA5" }}
                   >
                     {overview.residualRiskTo84.toFixed(0)}%
                   </p>
                 </div>
               </>
             ) : (
-              <p style={{ fontSize: 12, color: "var(--hint)" }}>자료없음</p>
+              <p className="mt-3 text-xs text-hint">자료없음</p>
             )}
           </div>
 
           {/* 카드 3: 이 나이대 가장 흔한 암 */}
-          <div style={cardStyle} className="min-w-0">
-            <p className="card-eyebrow break-keep" style={cardEyebrowStyle}>
-              이 나이대 가장 흔한 암
-            </p>
+          <div style={cardStyle} className={cardShellClass}>
+            <p className={cardTitleClass}>이 나이대 가장 흔한 암</p>
             {leader && (
               <>
-                <p
-                  className="min-w-0 break-keep leading-tight text-foreground"
-                  style={{ fontSize: 28, fontWeight: 500 }}
-                >
+                <p className="min-w-0 break-keep text-2xl font-bold leading-tight tracking-tight text-foreground sm:text-[28px]">
                   {leader.cancerName}
                 </p>
-                <p
-                  className="mt-1 whitespace-nowrap tabular-nums"
-                  style={{ fontSize: 12, color: "var(--muted)" }}
-                >
+                <p className="mt-2 whitespace-nowrap text-sm font-semibold tabular-nums leading-tight text-foreground">
                   {(leader.rate / 100000 * 100).toFixed(3)}% ·{" "}
-                  {Math.round(leader.rate)}명/10만
+                  {Math.round(leader.rate)}명/10만명
                 </p>
                 {(() => {
                   const chip = TREND_CHIP[leader.trend];
                   const ChipIcon = chip.Icon;
                   return (
                     <span
-                      className="inline-flex items-center"
+                      className="mt-3 hidden items-center gap-[3px] rounded-full px-2 py-[3px] text-[11px] font-medium sm:inline-flex"
                       style={{
-                        display: "inline-flex",
-                        alignItems: "center",
-                        gap: 3,
-                        fontSize: 11,
-                        fontWeight: 500,
-                        padding: "3px 8px",
-                        borderRadius: 20,
-                        marginTop: 8,
                         background: chip.bg,
                         color: chip.color,
                       }}
                     >
                       <ChipIcon
-                        className="shrink-0"
-                        style={{ width: 12, height: 12 }}
+                        className="h-3 w-3 shrink-0"
                         aria-hidden
                       />
                       {chip.label}

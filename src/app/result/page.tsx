@@ -12,9 +12,12 @@ import { OverviewTab } from "@/components/tabs/OverviewTab";
 import { RiskTab } from "@/components/tabs/RiskTab";
 import { GuideTab } from "@/components/tabs/GuideTab";
 import type { Sex } from "@/lib/types";
-import { initKakao, shareKakaoResult } from "@/lib/kakaoShare";
+import { shareKakaoResult } from "@/lib/kakaoShare";
 
 const DATA_SOURCE = "국립암센터 국가암등록통계";
+
+const actionBtnClass =
+  "inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-muted sm:px-3.5";
 
 export default function ResultPage() {
   return (
@@ -45,10 +48,6 @@ function ResultBody() {
   React.useEffect(() => {
     if (!isValid) router.replace("/");
   }, [isValid, router]);
-
-  React.useEffect(() => {
-    if (isValid) initKakao();
-  }, [isValid]);
 
   const handleSavePdf = React.useCallback(async () => {
     const isMobile =
@@ -111,15 +110,6 @@ function ResultBody() {
     }
   }, [ageRaw, sexRaw]);
 
-  const handleKakaoShare = React.useCallback(() => {
-    const ok = shareKakaoResult({ age, sex: sexRaw as Sex });
-    if (!ok) {
-      alert(
-        "카카오톡 공유를 사용할 수 없습니다. 카카오톡 앱 또는 외부 브라우저에서 다시 시도해 주세요."
-      );
-    }
-  }, [age, sexRaw]);
-
   if (!isValid) {
     return <div className="min-h-screen bg-background" />;
   }
@@ -130,61 +120,111 @@ function ResultBody() {
   return (
     <main className="relative min-h-screen bg-background">
       <div className="mx-auto w-full max-w-3xl px-4 py-5 sm:py-6">
-        {/* 상단 버튼 2개 (인쇄 제외) */}
-        <div className="mb-4 flex items-center justify-between print:hidden">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            다시 입력
-          </Link>
-          <div className="flex flex-col items-end gap-0">
-            <div className="flex flex-wrap items-center justify-end gap-2">
+        {/* 상단 액션 (인쇄 제외) */}
+        <div className="mb-4 print:hidden">
+          {/* 모바일 */}
+          <div className="space-y-2 sm:hidden">
+            <div className="flex items-center justify-between gap-3">
+              <Link
+                href="/"
+                className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-sm text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <ArrowLeft className="h-4 w-4 shrink-0" />
+                다시 입력
+              </Link>
               <button
                 type="button"
                 onClick={() => setInfoOpen(true)}
-                className="print:hidden inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
+                className={actionBtnClass}
               >
-                <Info className="h-4 w-4" />
+                <Info className="h-4 w-4 shrink-0" />
+                소개
+              </button>
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={async () => {
+                  console.log("[Kakao] button clicked");
+                  await shareKakaoResult({ age, sex });
+                }}
+                className={`${actionBtnClass} relative z-10 w-full`}
+              >
+                <Share2 className="h-4 w-4 shrink-0" />
+                카톡 공유
+              </button>
+              <button
+                type="button"
+                onClick={handleSavePdf}
+                disabled={isGenerating}
+                className={`${actionBtnClass} w-full ${
+                  isGenerating ? "cursor-not-allowed opacity-60" : ""
+                }`}
+              >
+                <Printer className="h-4 w-4 shrink-0" />
+                {isGenerating ? "PDF 생성 중..." : "PDF 저장"}
+              </button>
+            </div>
+            <p className="text-center text-[11px] leading-relaxed text-hint">
+              카카오톡 안에서 저장이 안 되면, 우측 상단 메뉴에서 외부
+              브라우저로 열기 후 다시 시도해 주세요.
+            </p>
+          </div>
+
+          {/* sm 이상: 한 줄 */}
+          <div className="hidden items-center justify-between gap-3 sm:flex">
+            <Link
+              href="/"
+              className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-sm text-muted-foreground transition-colors hover:text-foreground"
+            >
+              <ArrowLeft className="h-4 w-4 shrink-0" />
+              다시 입력
+            </Link>
+            <div className="flex shrink-0 items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setInfoOpen(true)}
+                className={actionBtnClass}
+              >
+                <Info className="h-4 w-4 shrink-0" />
                 앱 소개
               </button>
               <button
                 type="button"
-                onClick={handleKakaoShare}
-                className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
+                onClick={async () => {
+                  console.log("[Kakao] button clicked");
+                  await shareKakaoResult({ age, sex });
+                }}
+                className={`${actionBtnClass} relative z-10`}
               >
-                <Share2 className="h-4 w-4" />
+                <Share2 className="h-4 w-4 shrink-0" />
                 카카오톡 공유
               </button>
               <button
                 type="button"
                 onClick={handleSavePdf}
                 disabled={isGenerating}
-                className={`inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-muted ${
+                className={`${actionBtnClass} ${
                   isGenerating ? "cursor-not-allowed opacity-60" : ""
                 }`}
               >
-                <Printer className="h-4 w-4" />
+                <Printer className="h-4 w-4 shrink-0" />
                 {isGenerating ? "PDF 생성 중..." : "PDF 저장"}
               </button>
             </div>
-            <p className="mt-2 max-w-[220px] text-right text-[11px] leading-relaxed text-hint print:hidden md:hidden">
-              카카오톡 안에서 저장이 안 되면, 우측 상단 메뉴에서 외부
-              브라우저로 열기 후 다시 시도해 주세요.
-            </p>
           </div>
         </div>
 
         {/* 초록 헤더바 */}
-        <header className="print-color-exact flex items-center justify-between gap-3 rounded-2xl bg-teal px-5 py-4 text-white">
-          <div className="text-lg font-bold tracking-tight sm:text-xl">
+        <header className="print-color-exact flex flex-col gap-2 rounded-2xl bg-teal px-5 py-4 text-white sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+          <div className="break-keep text-lg font-bold tracking-tight sm:text-xl">
             {age}세 · {sexLabel} · 2025년 기준
           </div>
-          <div className="text-right text-[11px] leading-tight text-white/80">
-            데이터 출처
-            <br />
-            {DATA_SOURCE}
+          <div className="text-[11px] leading-relaxed text-white/80 sm:text-right sm:leading-tight">
+            <span className="font-medium text-white/90 sm:font-normal">
+              데이터 출처
+            </span>
+            <span className="mt-0.5 block sm:mt-0">{DATA_SOURCE}</span>
           </div>
         </header>
 

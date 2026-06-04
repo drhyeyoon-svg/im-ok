@@ -1,14 +1,6 @@
 import type { Metadata } from "next";
-import Script from "next/script";
-import { Noto_Sans_KR } from "next/font/google";
+import { KakaoSdkScript } from "@/components/KakaoSdkScript";
 import "./globals.css";
-
-const notoSansKr = Noto_Sans_KR({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-noto-sans-kr",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "암 위험 인포시트 | I'm OK",
@@ -22,7 +14,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko" className={notoSansKr.variable}>
+    <html lang="ko">
       <head>
         <link
           rel="stylesheet"
@@ -33,11 +25,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-background font-sans antialiased">
         {children}
-        <Script
-          src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.5/kakao.min.js"
-          strategy="afterInteractive"
-          crossOrigin="anonymous"
-        />
+        <KakaoSdkScript />
       </body>
     </html>
   );

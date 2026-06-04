@@ -18,12 +18,13 @@ const config: Config = {
     extend: {
       fontFamily: {
         sans: [
+          "Wanted Sans Variable",
+          "Wanted Sans",
+          "Pretendard Variable",
           "Pretendard",
-          "var(--font-noto-sans-kr)",
           "-apple-system",
           "BlinkMacSystemFont",
           "system-ui",
-          "Roboto",
           "sans-serif",
         ],
       },
