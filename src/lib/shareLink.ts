@@ -1,11 +1,25 @@
 import type { Sex } from "@/lib/types";
 
-function getSiteUrl(): string {
-  const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
-  if (typeof window !== "undefined") {
-    return fromEnv || window.location.origin;
+/** trailing slash 제거, http → https 보정 */
+function normalizeSiteUrl(raw: string): string {
+  const trimmed = raw.trim().replace(/\/$/, "");
+  if (!trimmed) return "";
+
+  if (trimmed.startsWith("http://")) {
+    return `https://${trimmed.slice("http://".length)}`;
   }
-  return fromEnv || "";
+  if (trimmed.startsWith("https://")) {
+    return trimmed;
+  }
+  return `https://${trimmed.replace(/^\/\//, "")}`;
+}
+
+function getSiteUrl(): string {
+  const fromEnv = process.env.NEXT_PUBLIC_SITE_URL;
+  const raw =
+    fromEnv ||
+    (typeof window !== "undefined" ? window.location.origin : "");
+  return normalizeSiteUrl(raw);
 }
 
 async function copyUrlToClipboard(url: string): Promise<boolean> {
@@ -33,6 +47,9 @@ export async function shareResultLink(params: {
   const siteUrl = getSiteUrl();
   const sexLabel = sex === "M" ? "남성" : "여성";
   const url = `${siteUrl}/result?age=${age}&sex=${sex}`;
+
+  console.log("[Share] siteUrl:", siteUrl);
+  console.log("[Share] final url:", url);
 
   const title = `암·OK | ${age}세 ${sexLabel} 암 위험 인포시트`;
   const text =

@@ -388,31 +388,9 @@ export function RiskTab({ age, sex, exportMode = false }: RiskTabProps) {
                           {r.cancerName}
                         </h4>
                       </div>
-                      <div className="shrink-0 text-right">
-                        <p className="break-keep text-[11px] text-muted-foreground">
-                          암부담
-                        </p>
-                        <p
-                          className="whitespace-nowrap text-base font-bold tabular-nums"
-                          style={{ color: burdenColor }}
-                        >
-                          {burden.toFixed(1)}
-                        </p>
-                      </div>
                     </div>
 
                     <div className="mt-3 grid grid-cols-3 gap-2">
-                      <div className="min-w-0">
-                        <p className="break-keep text-[11px] text-muted-foreground">
-                          치명도
-                        </p>
-                        <p
-                          className="whitespace-nowrap font-bold tabular-nums"
-                          style={{ color: mortalityColor(deathRate) }}
-                        >
-                          {deathRate.toFixed(1)}%
-                        </p>
-                      </div>
                       <div className="min-w-0">
                         <p className="break-keep text-[11px] text-muted-foreground">
                           빈도
@@ -426,16 +404,35 @@ export function RiskTab({ age, sex, exportMode = false }: RiskTabProps) {
                       </div>
                       <div className="min-w-0">
                         <p className="break-keep text-[11px] text-muted-foreground">
-                          분류
+                          암부담
                         </p>
-                        <span
-                          className={`inline-block break-keep rounded-full px-2 py-0.5 text-[10px] font-medium ${
-                            COLOR_CHIP_CLASS[badge.color]
-                          }`}
+                        <p
+                          className="whitespace-nowrap font-bold tabular-nums"
+                          style={{ color: burdenColor }}
                         >
-                          {badge.label}
-                        </span>
+                          {burden.toFixed(1)}
+                        </p>
                       </div>
+                      <div className="min-w-0">
+                        <p className="break-keep text-[11px] text-muted-foreground">
+                          치명도
+                        </p>
+                        <p
+                          className="whitespace-nowrap font-bold tabular-nums"
+                          style={{ color: mortalityColor(deathRate) }}
+                        >
+                          {deathRate.toFixed(1)}%
+                        </p>
+                      </div>
+                    </div>
+                    <div className="mt-2">
+                      <span
+                        className={`inline-block break-keep rounded-full px-2 py-0.5 text-[10px] font-medium ${
+                          COLOR_CHIP_CLASS[badge.color]
+                        }`}
+                      >
+                        {badge.label}
+                      </span>
                     </div>
                   </div>
                 );
