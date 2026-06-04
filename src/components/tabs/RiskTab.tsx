@@ -102,9 +102,9 @@ function classifyBadge(
 }
 
 const SORT_OPTIONS: { key: SortKey; label: string }[] = [
-  { key: "deathRate", label: "치명도" },
   { key: "incidence", label: "빈도" },
   { key: "burden", label: "암부담" },
+  { key: "deathRate", label: "치명도" },
 ];
 
 const TREND_ARROW: Record<Trend, string> = { up: "↑", down: "↓", flat: "→" };
@@ -164,7 +164,7 @@ export function RiskTab({ age, sex, exportMode = false }: RiskTabProps) {
 
   // 전체/TOP10 토글 + 정렬 상태 (기본: 치명도 높은 순)
   const [showAll, setShowAll] = React.useState(false);
-  const [sortKey, setSortKey] = React.useState<SortKey>("deathRate");
+  const [sortKey, setSortKey] = React.useState<SortKey>("incidence");
   const [sortDir, setSortDir] = React.useState<SortDir>("asc");
 
   const handleSort = (key: SortKey) => {
